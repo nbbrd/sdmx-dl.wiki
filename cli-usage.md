@@ -2,55 +2,58 @@
 
 All `sdmx-dl` commands produce CSV output and have the following hierarchy:
 
-![Commands mindmap](./img/commands-mindmap.png)
+![Commands mindmap](./img/commands-mindmap.svg)
 
-## `fetch` command
+## `fetch`
 Download data.
 
-### `data` command
+### `fetch data`
 Download observations.  
 Example: `sdmx-dl fetch data ECB EXR M.USD+CHF.EUR.SP00.A`  
+
 Output: `Key`(string),`TimePeriod`(datetime),`Value`(number)
 
-### `meta` command
+### `fetch meta`
 Download metadata.  
 Example: `sdmx-dl fetch meta ECB EXR M.USD+CHF.EUR.SP00.A`  
+
 Output: `Key`(string),`Concept`(string),`Value`(string)
 
-### `keys` command
+### `fetch keys`
 Download series keys.  
 Example: `sdmx-dl fetch keys ECB EXR .USD+CHF.EUR.SP00.A`  
+
 Output: `Key`(string)
 
-## `list` command
+## `list`
 List structural metadata and resources.
 
-### `sources` command
+### `list sources`
 List data sources.  
 Example: `sdmx-dl list sources`  
 
-### `flows` command
+### `list flows`
 List data flows.  
 Example: `sdmx-dl list flows ECB`  
 
-### `concepts` command
+### `list concepts`
 List data flow concepts.  
 Example: `sdmx-dl list concepts ECB EXR`  
 
-### `codes` command
+### `list codes`
 List codes from data flow concept.  
 Example: `sdmx-dl list codes ECB EXR FREQ`  
 
-### `features` command
+### `list features`
 List supported features of a data source.  
 Example: `sdmx-dl list features ECB`  
 
-### `drivers` command
+### `list drivers`
 List drivers properties.  
 
-## `setup` command
+## `setup`
 Setup sdmx-dl.
 
-### `ping` command
+### `ping`
 Check service availability.  
 Example: `sdmx-dl ping ECB`  
