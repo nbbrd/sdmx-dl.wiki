@@ -11,19 +11,32 @@ Download data.
 Download observations.  
 Example: `sdmx-dl fetch data ECB EXR M.USD+CHF.EUR.SP00.A`  
 
-Output: `Key`(string),`TimePeriod`(datetime),`Value`(number)
+Output: 
+[ 
+    [`Key`](./cli-datatypes#key),
+    [`TimePeriod`](./cli-datatypes#datetime),
+    [`Value`](./cli-datatypes#number)
+]
 
 ### `fetch meta`
 Download metadata.  
 Example: `sdmx-dl fetch meta ECB EXR M.USD+CHF.EUR.SP00.A`  
 
-Output: `Key`(string),`Concept`(string),`Value`(string)
+Output: 
+[ 
+    [`Key`](./cli-datatypes#key),
+    [`Concept`](./cli-datatypes#string),
+    [`Value`](./cli-datatypes#string)
+]
 
 ### `fetch keys`
 Download series keys.  
 Example: `sdmx-dl fetch keys ECB EXR .USD+CHF.EUR.SP00.A`  
 
-Output: `Key`(string)
+Output: 
+[ 
+    [`Key`](./cli-datatypes#key)
+]
 
 ## `list`
 List structural metadata and resources.
