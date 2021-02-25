@@ -1,17 +1,22 @@
+# CLI examples
+
 The main command is `sdmx-dl`.
 
-A few examples:
+`fetch data` examples:
 
-1. Download monthly exchange rates from Swiss franc  
-`sdmx-dl data ECB EXR M.CHF.EUR.SP00.A`
-2. Same as 1 with saving into a .csv file  
-`sdmx-dl data ECB EXR M.CHF.EUR.SP00.A -o C:\somewhere\fichier.csv`
-3. Same as 1 with displaying as human-readable table (powershell example)  
-`sdmx-dl data ECB EXR M.CHF.EUR.SP00.A | ConvertFrom-Csv | Select -Last 10 | Format-Table`
+1. Download monthly exchange rates of Swiss franc from ECB  
+`sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A`
+2. Same as 1 with saving into a CSV file  
+`sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A -o C:\somewhere\file.csv`
+3. Same as 1 with displaying as human-readable table (PowerShell example)  
+`sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A | ConvertFrom-Csv | Select -Last 10 | Format-Table`
 4. Same as 1 with US dollar alongside Swiss franc  
-`sdmx-dl data ECB EXR M.CHF+USD.EUR.SP00.A`
+`sdmx-dl fetch data ECB EXR M.CHF+USD.EUR.SP00.A`
 5. Same as 1 for every available currencies  
-`sdmx-dl data ECB EXR M..EUR.SP00.A`
+`sdmx-dl fetch data ECB EXR M..EUR.SP00.A`
+
+`list` examples:
+
 6. List available datasets from a source (ECB)  
 `sdmx-dl list flows ECB`
 7. List available series in a dataset (EXR)  
