@@ -34,8 +34,8 @@ Main options:
 - [`-l, --languages<langs>`](./cli-options#languages) - Language priority list.
 
 Other options: 
-[`Network`](./cli-options#network), 
-[`CSV`](./cli-options#csv), 
+[`CSV`](./cli-options#csv),
+[`Network`](./cli-options#network),
 [`ObsFormat`](./cli-options#obs-format)
 
 Output format:
@@ -62,8 +62,8 @@ Main options:
 - [`--sort`](./cli-options#sort) - Sort output.
 
 Other options: 
-[`Network`](./cli-options#network), 
-[`CSV`](./cli-options#csv)
+[`CSV`](./cli-options#csv),
+[`Network`](./cli-options#network)
 
 Output format: 
 [
@@ -89,8 +89,8 @@ Main options:
 - [`--sort`](./cli-options#sort) - Sort output.
 
 Other options: 
-[`Network`](./cli-options#network), 
-[`CSV`](./cli-options#csv)
+[`CSV`](./cli-options#csv),
+[`Network`](./cli-options#network)
 
 Output format: 
 [
@@ -131,11 +131,51 @@ List data flows.
 
 Example: `sdmx-dl list flows ECB`  
 
+Parameters:
+- [`source`](./cli-datatypes#source) - Data source name.
+
+Main options:  
+- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source definitions.
+- [`-l, --languages<langs>`](./cli-options#languages) - Language priority list.
+- [`--sort`](./cli-options#sort) - Sort output.
+
+Other options: 
+[`CSV`](./cli-options#csv),
+[`Network`](./cli-options#network)
+
+Output format: 
+[
+    [`Ref:flow`](./cli-datatypes#flow),
+    [`Label:string`](./cli-datatypes#string)
+]
+
 <a id="list-concepts" href="#list-concepts">![list concepts](https://img.shields.io/badge/list-concepts-859900?style=flat-square)</a>
 
 List data flow concepts.  
 
 Example: `sdmx-dl list concepts ECB EXR`  
+
+Parameters:
+- [`source`](./cli-datatypes#source) - Data source name.
+- [`flow`](./cli-datatypes#flow) - Data flow reference.
+
+Main options:  
+- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source definitions.
+- [`-l, --languages<langs>`](./cli-options#languages) - Language priority list.
+- [`--sort`](./cli-options#sort) - Sort output.
+
+Other options: 
+[`CSV`](./cli-options#csv),
+[`Network`](./cli-options#network)
+
+Output format: 
+[
+    [`Concept:string`](./cli-datatypes#string),
+    [`Label:string`](./cli-datatypes#string),
+    [`Type:enum`](./cli-datatypes#enum),
+    [`Coded:bool`](./cli-datatypes#bool),
+    [`Position:int`](./cli-datatypes#int)
+]
 
 <a id="list-codes" href="#list-codes">![list codes](https://img.shields.io/badge/list-codes-859900?style=flat-square)</a>
 
@@ -143,15 +183,63 @@ List codes from data flow concept.
 
 Example: `sdmx-dl list codes ECB EXR FREQ`  
 
+Parameters:
+- [`source`](./cli-datatypes#source) - Data source name.
+- [`flow`](./cli-datatypes#flow) - Data flow reference.
+- [`concept`](./cli-datatypes#string) - Concept name.
+
+Main options:  
+- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source definitions.
+- [`-l, --languages<langs>`](./cli-options#languages) - Language priority list.
+- [`--sort`](./cli-options#sort) - Sort output.
+
+Other options: 
+[`CSV`](./cli-options#csv),
+[`Network`](./cli-options#network)
+
+Output format: 
+[
+    [`Code:string`](./cli-datatypes#string),
+    [`Label:string`](./cli-datatypes#string)
+]
+
 <a id="list-features" href="#list-features">![list features](https://img.shields.io/badge/list-features-859900?style=flat-square)</a>
 
 List supported features of a data source.  
 
 Example: `sdmx-dl list features ECB`  
 
+Parameters:
+- [`source`](./cli-datatypes#source) - Data source name.
+
+Main options:  
+- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source definitions.
+- [`-l, --languages<langs>`](./cli-options#languages) - Language priority list.
+- [`--sort`](./cli-options#sort) - Sort output.
+
+Other options: 
+[`CSV`](./cli-options#csv),
+[`Network`](./cli-options#network)
+
+Output format: 
+[
+    [`SupportedFeature:enum`](./cli-datatypes#enum)
+]
+
 <a id="list-drivers" href="#list-drivers">![list drivers](https://img.shields.io/badge/list-drivers-859900?style=flat-square)</a>
 
-List drivers properties.  
+List driver names and properties.  
+
+Main options:  
+- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source 
+
+Other options: 
+[`CSV`](./cli-options#csv)
+
+Output format: 
+[
+    [`SupportedFeature:enum`](./cli-datatypes#enum)
+]
 
 <a id="setup" href="#setup">![setup](https://img.shields.io/badge/setup--268bd2?style=flat-square)</a>
 
