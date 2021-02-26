@@ -4,7 +4,7 @@ The commands follow the conventional Unix option syntaxes with short and long op
 
 A command-line help can be triggered by using the option `-h`.
 
-By default, all commands print the result on the standard output. This behavior is useful for combining commands. PowerShell example: `sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A | ConvertFrom-Csv | Select -Last 10 | Format-Table`
+By default, all commands print the result on the standard output. This behavior is useful for combining commands. PowerShell example: `sdmx-dl fetch data ECB EXR A.CHF.EUR.SP00.A | ConvertFrom-Csv | Format-Table`
 
 All commands produce CSV output.
 
@@ -39,10 +39,10 @@ Other options:
 [`ObsFormat`](./cli-options#obs-format)
 
 Output format:
-[ 
+[
     [`Series:key`](./cli-datatypes#key),
-    [`TimePeriod:datetime`](./cli-datatypes#datetime),
-    [`Value:number`](./cli-datatypes#number)
+    [`ObsPeriod:datetime`](./cli-datatypes#datetime),
+    [`ObsValue:number`](./cli-datatypes#number)
 ]
 
 <a id="fetch-meta" href="#fetch-meta">![fetch meta](https://img.shields.io/badge/fetch-meta-dc322f?style=flat-square)</a>
@@ -66,7 +66,7 @@ Other options:
 [`CSV`](./cli-options#csv)
 
 Output format: 
-[ 
+[
     [`Series:key`](./cli-datatypes#key),
     [`Concept:string`](./cli-datatypes#string),
     [`Value:string`](./cli-datatypes#string)
@@ -93,7 +93,7 @@ Other options:
 [`CSV`](./cli-options#csv)
 
 Output format: 
-[ 
+[
     [`Series:key`](./cli-datatypes#key)
 ]
 
@@ -103,9 +103,27 @@ List resources and structural metadata.
 
 <a id="list-sources" href="#list-sources">![list sources](https://img.shields.io/badge/list-sources-859900?style=flat-square)</a>
 
-List data sources.  
+List data source names and properties.  
 
 Example: `sdmx-dl list sources`  
+
+Main options:  
+- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source definitions.
+
+Other options: 
+[`CSV`](./cli-options#csv)
+
+Output format: 
+[
+    [`Name:source`](./cli-datatypes#source),
+    [`Description:string`](./cli-datatypes#string),
+    [`Aliases:list`](./cli-datatypes#list),
+    [`Driver:string`](./cli-datatypes#string),
+    [`Dialect:string`](./cli-datatypes#string),
+    [`Endpoint:url`](./cli-datatypes#url),
+    [`Properties:list`](./cli-datatypes#list),
+    [`Website:url`](./cli-datatypes#url)
+]
 
 <a id="list-flows" href="#list-flows">![list flows](https://img.shields.io/badge/list-flows-859900?style=flat-square)</a>
 
