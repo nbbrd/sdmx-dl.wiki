@@ -45,6 +45,18 @@ Output format:
     [`ObsValue:number`](./cli-datatypes#number)
 ]
 
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+Series | ObsPeriod | ObsValue
+--- | --- | ---
+M.CHF.EUR.SP00.A |1999-01-01T00:00:00 | 1.605495
+M.CHF.EUR.SP00.A |1999-02-01T00:00:00 | 1.59785
+M.CHF.EUR.SP00.A |1999-03-01T00:00:00 | 1.595430434782609
+M.CHF.EUR.SP00.A |1999-04-01T00:00:00 | 1.601531818181818
+</details>
+<br/>
+
 <a id="fetch-meta" href="#fetch-meta">![fetch meta](https://img.shields.io/badge/fetch-meta-dc322f?style=flat-square)</a>
 
 Download time series metadata.  
@@ -72,6 +84,20 @@ Output format:
     [`Value:string`](./cli-datatypes#string)
 ]
 
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+Series | Concept | Value
+--- | --- | ---
+M.CHF.EUR.SP00.A | COLLECTION | A
+M.CHF.EUR.SP00.A | UNIT | CHF
+M.CHF.EUR.SP00.A | DECIMALS | 4
+M.CHF.EUR.SP00.A | SOURCE_AGENCY | 4F0
+M.CHF.EUR.SP00.A | UNIT_MULT | 0
+M.CHF.EUR.SP00.A | TITLE | Swiss franc/Euro
+</details>
+<br/>
+
 <a id="fetch-keys" href="#fetch-keys">![fetch keys](https://img.shields.io/badge/fetch-keys-dc322f?style=flat-square)</a>
 
 Download time series keys.  
@@ -97,6 +123,18 @@ Output format:
     [`Series:key`](./cli-datatypes#key)
 ]
 
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+| Series |
+| --- |
+| A.CHF.EUR.SP00.A |
+| D.CHF.EUR.SP00.A |
+| H.CHF.EUR.SP00.A |
+| M.CHF.EUR.SP00.A |
+</details>
+<br/>
+
 <a id="list" href="#list">![list](https://img.shields.io/badge/list--859900?style=flat-square)</a>
 
 List resources and structural metadata.
@@ -121,9 +159,20 @@ Output format:
     [`Driver:string`](./cli-datatypes#string),
     [`Dialect:string`](./cli-datatypes#string),
     [`Endpoint:url`](./cli-datatypes#url),
-    [`Properties:list`](./cli-datatypes#list),
+    [`Properties:map`](./cli-datatypes#list),
     [`Website:url`](./cli-datatypes#url)
 ]
+
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+Name | Description | Aliases | Driver | Dialect | Endpoint | Properties | Website
+--- | --- | --- | --- | --- | --- | --- | ---
+ABS | Australian Bureau of Statistics |  | ri:abs |  | http://stat.data.abs.gov.au/restsdmx/sdmx.ashx |  | http://stat.data.abs.gov.au
+ECB | European Central Bank |  | ri:sdmx21 | ECB2020 | https://sdw-wsrest.ecb.europa.eu/service | detailSupported=true | https://sdw.ecb.europa.eu
+ESTAT | Eurostat | EUROSTAT | connectors:eurostat |  | http://ec.europa.eu/eurostat/SDMX/diss-web/rest |  | https://ec.europa.eu/eurostat/data/database
+</details>
+<br/>
 
 <a id="list-flows" href="#list-flows">![list flows](https://img.shields.io/badge/list-flows-859900?style=flat-square)</a>
 
@@ -148,6 +197,17 @@ Output format:
     [`Ref:flow`](./cli-datatypes#flow),
     [`Label:string`](./cli-datatypes#string)
 ]
+
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+|Ref         |Label                         |
+|------------|------------------------------|
+|ECB:AME(1.0)|AMECO                         |
+|ECB:BKN(1.0)|Banknotes statistics          |
+|ECB:BLS(1.0)|Bank Lending Survey Statistics|
+</details>
+<br/>
 
 <a id="list-concepts" href="#list-concepts">![list concepts](https://img.shields.io/badge/list-concepts-859900?style=flat-square)</a>
 
@@ -177,6 +237,20 @@ Output format:
     [`Position:int`](./cli-datatypes#int)
 ]
 
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+|Concept     |Label                         |Type     |Coded|Position|
+|------------|------------------------------|---------|-----|--------|
+|FREQ        |Frequency                     |dimension|true |1       |
+|CURRENCY    |Currency                      |dimension|true |2       |
+|CURRENCY_DENOM|Currency denominator          |dimension|true |3       |
+|EXR_TYPE    |Exchange rate type            |dimension|true |4       |
+|EXR_SUFFIX  |Series variation - EXR context|dimension|true |5       |
+|TIME_FORMAT |Time format code              |attribute|false|        |
+</details>
+<br/>
+
 <a id="list-codes" href="#list-codes">![list codes](https://img.shields.io/badge/list-codes-859900?style=flat-square)</a>
 
 List codes from data flow concept.  
@@ -203,6 +277,17 @@ Output format:
     [`Label:string`](./cli-datatypes#string)
 ]
 
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+|Code        |Label                         |
+|------------|------------------------------|
+|A           |Annual                        |
+|Q           |Quarterly                     |
+|B           |Daily - businessweek          |
+</details>
+<br/>
+
 <a id="list-features" href="#list-features">![list features](https://img.shields.io/badge/list-features-859900?style=flat-square)</a>
 
 List supported features of a data source.  
@@ -226,9 +311,20 @@ Output format:
     [`SupportedFeature:enum`](./cli-datatypes#enum)
 ]
 
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+|SupportedFeature|
+|----------------|
+|SERIES_KEYS_ONLY|
+</details>
+<br/>
+
 <a id="list-drivers" href="#list-drivers">![list drivers](https://img.shields.io/badge/list-drivers-859900?style=flat-square)</a>
 
 List driver names and properties.  
+
+Example: `sdmx-dl list drivers`  
 
 Main options:  
 - [`-s, --sources<file>`](./cli-options#sources) - File that provides data source 
@@ -240,6 +336,17 @@ Output format:
 [
     [`SupportedFeature:enum`](./cli-datatypes#enum)
 ]
+
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+|Name        |SupportedProperties                                                                                   |
+|------------|------------------------------------------------------------------------------------------------------|
+|ri:dotstat  |connectTimeout,readTimeout,maxRedirects,preemptiveAuthentication                                      |
+|ri:nbb      |connectTimeout,readTimeout,maxRedirects,preemptiveAuthentication                                      |
+|ri:sdmx21   |connectTimeout,readTimeout,maxRedirects,preemptiveAuthentication,detailSupported,trailingSlashRequired|
+</details>
+<br/>
 
 <a id="setup" href="#setup">![setup](https://img.shields.io/badge/setup--268bd2?style=flat-square)</a>
 
