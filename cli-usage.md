@@ -2,21 +2,51 @@
 
 The commands follow the conventional Unix option syntaxes with short and long options (e.g. `-h` and `--help`).
 
-A command-line help can be triggered by using the option `-h`.
+Inline help can be triggered by using the option `-h`.  
+Verbose mode can be triggered by using the option `-v`.  
 
-By default, all commands print the result on the standard output. This behavior is useful for combining commands. PowerShell example: `sdmx-dl fetch data ECB EXR A.CHF.EUR.SP00.A | ConvertFrom-Csv | Format-Table`
+By default, all commands print the result on the standard output.  
+This behavior is useful for combining commands.  
+PowerShell example: `sdmx-dl fetch data ECB EXR A.CHF.EUR.SP00.A | ConvertFrom-Csv | Format-Table`
 
 All commands produce CSV output.
 
-They have the following verb+noun hierarchy:
+## Commands summary
+
+All commands have the following verb+noun hierarchy:
 
 ![Commands mindmap](https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IFREXG4lJXtpbml0OnsndGhlbWVWYXJpYWJsZXMnOiB7J3RleHRDb2xvcic6ICcjZmRmNmUzJywgJ2ZvbnRTaXplJzogJzEycHgnfSwnZmxvd2NoYXJ0Jzp7J25vZGVTcGFjaW5nJzogNSwgJ3JhbmtTcGFjaW5nJzogMzB9fX0lJVxuXG5ye3tzZG14LWRsfX1cbnIgLS0tIGYoW2ZldGNoXSkgLS0tIGRhdGEgJiBtZXRhICYga2V5c1xuciAtLS0gbChbbGlzdF0pIC0tLSBzb3VyY2VzICYgZmxvd3MgJiBjb25jZXB0cyAmIGNvZGVzICYgZmVhdHVyZXMgJiBkcml2ZXJzXG5yIC0tLSBzKFtzZXR1cF0pIC0tLSBjb21wbGV0aW9uICYgbGF1bmNoZXJcbnIgLS0tLSBwaW5nXG5cbmNsYXNzRGVmIGRlZmF1bHQgZmlsbDojOTNhMWExLHN0cm9rZS13aWR0aDowcHhcbmxpbmtTdHlsZSBkZWZhdWx0IHN0cm9rZTojOTNhMWExXG5cbmNsYXNzRGVmIGZ4IGZpbGw6I2RjMzIyZlxuY2xhc3MgZixkYXRhLG1ldGEsa2V5cyBmeDtcblxuY2xhc3NEZWYgbHggZmlsbDojODU5OTAwXG5jbGFzcyBsLHNvdXJjZXMsZmxvd3MsY29uY2VwdHMsY29kZXMsZmVhdHVyZXMsZHJpdmVycyBseDtcblxuY2xhc3NEZWYgc3ggZmlsbDojMjY4YmQyXG5jbGFzcyBzLGNvbXBsZXRpb24sbGF1bmNoZXIscGluZyBzeDsiLCJtZXJtYWlkIjp7fSwidXBkYXRlRWRpdG9yIjpmYWxzZX0)
-
-## Commands
 
 <a id="fetch" href="#fetch">![fetch](https://img.shields.io/badge/fetch--dc322f?style=flat-square)</a>
 
 Download time series.
+
+Subcommands:
+[data](#fetch-data),
+[meta](#fetch-meta),
+[keys](#fetch-keys)
+
+<a id="list" href="#list">![list](https://img.shields.io/badge/list--859900?style=flat-square)</a>
+
+List resources and structural metadata.
+
+Subcommands:
+[sources](#list-sources),
+[flows](#list-flows),
+[concepts](#list-concepts),
+[codes](#list-codes),
+[features](#list-features),
+[drivers](#list-drivers)
+
+<a id="setup" href="#setup">![setup](https://img.shields.io/badge/setup--268bd2?style=flat-square)</a>
+
+Setup sdmx-dl.
+
+Subcommands:
+[completion](#setup-completion),
+[launcher](#setup-launcher)
+
+## Commands details
 
 <a id="fetch-data" href="#fetch-data">![fetch data](https://img.shields.io/badge/fetch-data-dc322f?style=flat-square)</a>
 
@@ -134,10 +164,6 @@ Output format:
 | M.CHF.EUR.SP00.A |
 </details>
 <br/>
-
-<a id="list" href="#list">![list](https://img.shields.io/badge/list--859900?style=flat-square)</a>
-
-List resources and structural metadata.
 
 <a id="list-sources" href="#list-sources">![list sources](https://img.shields.io/badge/list-sources-859900?style=flat-square)</a>
 
@@ -347,10 +373,6 @@ Output format:
 |ri:sdmx21   |connectTimeout,readTimeout,maxRedirects,preemptiveAuthentication,detailSupported,trailingSlashRequired|
 </details>
 <br/>
-
-<a id="setup" href="#setup">![setup](https://img.shields.io/badge/setup--268bd2?style=flat-square)</a>
-
-Setup sdmx-dl.
 
 <a id="ping" href="#ping">![ping](https://img.shields.io/badge/ping--268bd2?style=flat-square)</a>
 
