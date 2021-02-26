@@ -9,13 +9,13 @@ By default, all commands print the result on the standard output.
 This behavior is useful for combining commands.  
 PowerShell example: `sdmx-dl fetch data ECB EXR A.CHF.EUR.SP00.A | ConvertFrom-Csv | Format-Table`
 
-All commands produce CSV output.
+Most commands produce CSV output.
 
 ## Commands summary
 
 All commands have the following verb+noun hierarchy:
 
-![Commands mindmap](https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IFREXG4lJXtpbml0OnsndGhlbWVWYXJpYWJsZXMnOiB7J3RleHRDb2xvcic6ICcjZmRmNmUzJywgJ2ZvbnRTaXplJzogJzEycHgnfSwnZmxvd2NoYXJ0Jzp7J25vZGVTcGFjaW5nJzogNSwgJ3JhbmtTcGFjaW5nJzogMzB9fX0lJVxuXG5ye3tzZG14LWRsfX1cbnIgLS0tIGYoW2ZldGNoXSkgLS0tIGRhdGEgJiBtZXRhICYga2V5c1xuciAtLS0gbChbbGlzdF0pIC0tLSBzb3VyY2VzICYgZmxvd3MgJiBjb25jZXB0cyAmIGNvZGVzICYgZmVhdHVyZXMgJiBkcml2ZXJzXG5yIC0tLSBzKFtzZXR1cF0pIC0tLSBjb21wbGV0aW9uICYgbGF1bmNoZXJcbnIgLS0tLSBwaW5nXG5cbmNsYXNzRGVmIGRlZmF1bHQgZmlsbDojOTNhMWExLHN0cm9rZS13aWR0aDowcHhcbmxpbmtTdHlsZSBkZWZhdWx0IHN0cm9rZTojOTNhMWExXG5cbmNsYXNzRGVmIGZ4IGZpbGw6I2RjMzIyZlxuY2xhc3MgZixkYXRhLG1ldGEsa2V5cyBmeDtcblxuY2xhc3NEZWYgbHggZmlsbDojODU5OTAwXG5jbGFzcyBsLHNvdXJjZXMsZmxvd3MsY29uY2VwdHMsY29kZXMsZmVhdHVyZXMsZHJpdmVycyBseDtcblxuY2xhc3NEZWYgc3ggZmlsbDojMjY4YmQyXG5jbGFzcyBzLGNvbXBsZXRpb24sbGF1bmNoZXIscGluZyBzeDsiLCJtZXJtYWlkIjp7fSwidXBkYXRlRWRpdG9yIjpmYWxzZX0)
+![Commands mindmap](https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IFREXG4lJXtpbml0OnsndGhlbWVWYXJpYWJsZXMnOiB7J3RleHRDb2xvcic6ICcjZmRmNmUzJywgJ2ZvbnRTaXplJzogJzEycHgnfSwnZmxvd2NoYXJ0Jzp7J25vZGVTcGFjaW5nJzogNSwgJ3JhbmtTcGFjaW5nJzogMzB9fX0lJVxuXG5ye3tzZG14LWRsfX1cbnIgLS0tIGYoW2ZldGNoXSkgLS0tIGRhdGEgJiBtZXRhICYga2V5c1xuciAtLS0gbChbbGlzdF0pIC0tLSBzb3VyY2VzICYgZmxvd3MgJiBjb25jZXB0cyAmIGNvZGVzICYgZmVhdHVyZXMgJiBkcml2ZXJzXG5yIC0tLSBjKFtjaGVja10pIC0tLSBzdGF0dXNcbnIgLS0tIHMoW3NldHVwXSkgLS0tIGNvbXBsZXRpb24gJiBsYXVuY2hlclxuXG5jbGFzc0RlZiBkZWZhdWx0IGZpbGw6IzkzYTFhMSxzdHJva2Utd2lkdGg6MHB4XG5saW5rU3R5bGUgZGVmYXVsdCBzdHJva2U6IzkzYTFhMVxuXG5jbGFzc0RlZiBmeCBmaWxsOiNkYzMyMmZcbmNsYXNzIGYsZGF0YSxtZXRhLGtleXMgZng7XG5cbmNsYXNzRGVmIGx4IGZpbGw6Izg1OTkwMFxuY2xhc3MgbCxzb3VyY2VzLGZsb3dzLGNvbmNlcHRzLGNvZGVzLGZlYXR1cmVzLGRyaXZlcnMgbHg7XG5cbmNsYXNzRGVmIGN4IGZpbGw6IzI2OGJkMlxuY2xhc3MgYyxzdGF0dXMgY3g7XG5cbmNsYXNzRGVmIHN4IGZpbGw6I2I1ODkwMFxuY2xhc3Mgcyxjb21wbGV0aW9uLGxhdW5jaGVyLHBpbmcgc3g7IiwibWVybWFpZCI6e30sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
 
 <a id="fetch" href="#fetch">![fetch](https://img.shields.io/badge/fetch--dc322f?style=flat-square)</a>
 
@@ -38,7 +38,14 @@ Subcommands:
 [features](#list-features),
 [drivers](#list-drivers)
 
-<a id="setup" href="#setup">![setup](https://img.shields.io/badge/setup--268bd2?style=flat-square)</a>
+<a id="check" href="#check">![check](https://img.shields.io/badge/check--268bd2?style=flat-square)</a>
+
+Check resources and services.
+
+Subcommands:
+[status](#check-status)
+
+<a id="setup" href="#setup">![setup](https://img.shields.io/badge/setup--b58900?style=flat-square)</a>
 
 Setup sdmx-dl.
 
@@ -374,8 +381,42 @@ Output format:
 </details>
 <br/>
 
-<a id="ping" href="#ping">![ping](https://img.shields.io/badge/ping--268bd2?style=flat-square)</a>
+<a id="check-status" href="#check-status">![check status](https://img.shields.io/badge/check-status-268bd2?style=flat-square)</a>
 
 Check service availability.  
 
-Example: `sdmx-dl ping ECB`  
+Example: `sdmx-dl check status ECB`  
+
+Parameters:
+- [`sources`](./cli-datatypes#list) - Data source names.
+
+Main options:  
+- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source 
+- [`-l, --languages<langs>`](./cli-options#languages) - Language priority list.
+- [`--no-parallel`](./cli-options#no-parallel) - Disable parallel queries.
+- [`--sort`](./cli-options#sort) - Sort output.
+
+Other options: 
+[`CSV`](./cli-options#csv),
+[`Network`](./cli-options#network)
+
+Output format: 
+[
+    [`Source:source`](./cli-datatypes#source),
+    [`State:enum`](./cli-datatypes#enum),
+    [`DurationInMillis:int`](./cli-datatypes#int),
+    [`ErrorMessage:string`](./cli-datatypes#string)
+]
+
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+| Source | State | DurationInMillis | ErrorMessage |
+| --- | --- | --- | --- |
+| ECB |OK | 726 | |
+</details>
+<br/>
+
+<a id="setup-completion" href="#setup-completion">![ping](https://img.shields.io/badge/setup-completion-b58900?style=flat-square)</a>
+
+<a id="setup-launcher" href="#setup-launcher">![setup launcher](https://img.shields.io/badge/setup-launcher-b58900?style=flat-square)</a>
