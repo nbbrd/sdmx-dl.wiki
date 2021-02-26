@@ -2,9 +2,11 @@
 
 ## `source`
 
-A source is a string that identify of a data source.  
-It has no specific format but is usually short and uppercase.  
-For example:
+A source is a string that identifies of a data source.  
+
+Format: nothing specific but usually short and uppercase.  
+
+Examples:
 
 | source | description |
 | --- | --- |
@@ -15,6 +17,9 @@ For example:
 ## `flow`
 
 A flow is a string that identifies a multi dimensional dataset.  
+
+Format: _TODO_
+
 Examples:
 
 | flow | description |
@@ -24,20 +29,13 @@ Examples:
 
 ## `key`
 
-A key is a string that identify a data subset of a dataset.
-(_In a cube, it would be a slice identifier_)
+A key is a string that identifies a data subset of a dataset
+(_In a cube, it would be a slice identifier_).
+A key can identify single or multiple time series.
 
-The key format is either an ordered list of dimension values separated by a dot or the special keyword `all`.  
-For example:
+Format: either an ordered list of dimension values separated by a dot (`.`) or the special keyword `all`.  
 
-| key | dimensions |
-| --- | --- |
-| `CHF.M` | currency; frequency |
-| `M.CHF.EUR.SP00.A` | frequency; currency; currency denominator; exchange rate type; series variation |
-| `all` | every dimensions available in the current flow |
-
-A key identifies single or multiple time series.  
-For example:
+Examples:
 
 | key | type | description |
 | --- | --- | --- |
