@@ -6,9 +6,6 @@ Inline help can be triggered by using the option `-h`.
 Verbose mode can be triggered by using the option `-v`.  
 
 By default, all commands print the result on the standard output.  
-This behavior is useful for combining commands.  
-PowerShell example: `sdmx-dl fetch data ECB EXR A.CHF.EUR.SP00.A | ConvertFrom-Csv | Format-Table`
-
 Most commands produce CSV output.
 
 ## Commands summary
@@ -360,7 +357,7 @@ List driver names and properties.
 Example: `sdmx-dl list drivers`  
 
 Main options:  
-- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source 
+- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source definitions.
 
 Other options: 
 [`CSV`](./cli-options#csv)
@@ -391,7 +388,7 @@ Parameters:
 - [`sources`](./cli-datatypes#list) - Data source names.
 
 Main options:  
-- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source 
+- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source definitions.
 - [`-l, --languages<langs>`](./cli-options#languages) - Language priority list.
 - [`--no-parallel`](./cli-options#no-parallel) - Disable parallel queries.
 - [`--sort`](./cli-options#sort) - Sort output.
