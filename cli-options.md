@@ -1,14 +1,13 @@
 # CLI options
 
 An option has the following caracteristics:
-- it has a name prefixed with two hyphens (e.g. `--version`).
-- it may have a shortcut prefixed with one hyphen (e.g. `--help` and `-h`).
+- it has a name prefixed by two hyphens (e.g. `--version`).
+- it may have a shortcut prefixed by one hyphen (e.g. `-h` is a shortcut of `--help`).
 - it is case-sensitive
-- it is always optional!
 
-Shortcuts can be grouped behind one hyphen (e.g. `-vh` is equivalent to `--verbose --help`).
+Shortcuts can be grouped behind one hyphen (e.g. `-vh` is equivalent to `-v -h`).
 
-The options default values are not system-dependent.
+The options default values are system-independent.
 
 ## Common
 
@@ -19,8 +18,8 @@ General-purpose options used by various commands.
 | <a id="verbose" href="#verbose">`--verbose`</a> | `-v` | - | Enable verbose mode. |
 | <a id="help" href="#help">`--help`</a> | `-h` | - | Show this help message and exit. |
 | <a id="version" href="#version">`--version`</a> | `-V` | - | Print version information and exit. |
-| <a id="no-parallel" href="#no-parallel">`--no-parallel`</a> | - | - | Disable parallel queries. |
-| <a id="sort" href="#sort">`--sort`</a> | - | - | Sort output. |
+| <a id="no-parallel" href="#no-parallel">`--no-parallel`</a> | - | - | Disable parallel execution. |
+| <a id="sort" href="#sort">`--sort`</a> | - | - | Sort output by natural order. |
 
 ## SDMX
 
@@ -73,4 +72,4 @@ The default date-time format is [ISO-8601](https://en.wikipedia.org/wiki/ISO_860
 | <a id="datetime" href="#datetime">`--datetime`</a> | `-S` | [`<pattern>`](./cli-datatypes#string) | Pattern used to format dates and times. |
 | <a id="number" href="#number">`--number`</a> | `-N` | [`<pattern>`](./cli-datatypes#string) | Pattern used to format numbers. |
 | <a id="no-grouping" href="#no-grouping">`--no-grouping`</a> | -  | - | Ignore number grouping. |
-| <a id="relax-time-period" href="#relax-time-period">`--relax-time-period`</a> | - | - | Use date pattern if time is not necessary. |
+| <a id="relax-time" href="#relax-time">`--relax-time`</a> | - | - | Use date pattern if time is not necessary. |
