@@ -1,6 +1,18 @@
 # CLI options
 
+An option has the following caracteristics:
+- it has a name prefixed with two hyphens (e.g. `--version`).
+- it may have a shortcut prefixed with one hyphen (e.g. `--help` and `-h`).
+- it is case-sensitive
+- it is always optional!
+
+Shortcuts can be grouped behind one hyphen (e.g. `-vh` is equivalent to `--verbose --help`).
+
+The options default values are not system-dependent.
+
 ## Common
+
+General-purpose options used by various commands.
 
 | Name | Shortcut | Parameter | Description |
 | --- | --- | --- | --- |
@@ -12,12 +24,19 @@
 
 ## SDMX
 
+SDMX-specific options.
+
 | Name | Shortcut | Parameter | Description |
 | --- | --- | --- | --- |
 | <a id="sources" href="#sources">`--sources`</a> | `-s` | [`<file>`](./cli-datatypes#file) | File that provides data source definitions. |
 | <a id="languages" href="#languages">`--languages`</a> | `-l` | [`<langs>`](./cli-datatypes#langs) | Language priority list. |
 
 ## CSV
+
+CSV options used to format content.  
+The default format is [RFC4180](https://tools.ietf.org/html/rfc4180).
+
+_Note that delimiter, newLine and quote must use different characters_.
 
 | Name | Shortcut | Parameter | Description |
 | --- | --- | --- | --- |
@@ -31,6 +50,8 @@
 
 ## Network
 
+Network-related options used to deal with performance, proxies, security and authentication.
+
 | Name | Shortcut | Parameter | Description |
 | --- | --- | --- | --- |
 | <a id="no-cache" href="#no-cache">`--no-cache`</a> | - | - | Disable caching. |
@@ -41,6 +62,9 @@
 | <a id="user" href="#user">`--user`</a> | - | [`<user:password>`](./cli-datatypes#user) | Specify the user and password to use for server authentication. |
 
 ## Obs format
+
+Observation options used to format dates, times and numbers.  
+The default date-time format is [ISO-8601](https://en.wikipedia.org/wiki/ISO_8601).
 
 | Name | Shortcut | Parameter | Description |
 | --- | --- | --- | --- |

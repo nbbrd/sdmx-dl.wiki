@@ -1,16 +1,17 @@
 # CLI usage
 
-The commands follow the conventional Unix option syntaxes with short and long options (e.g. `-h` and `--help`).
-
-Inline help can be triggered by using the option `-h`.  
-Verbose mode can be triggered by using the option `-v`.  
-
 By default, all commands print the result on the standard output.  
 Most commands produce CSV output.
 
+Command arguments are composed of options and positional parameters. Options have a name, positional parameters are usually the values that follow the options, but they may be mixed.
+
+All commands share the following options:
+- [`-h, --help`](./cli-options#help) - Show an help message and exit.
+- [`-v, --verbose`](./cli-options#verbose) -  Enable verbose mode.
+
 ## Commands summary
 
-All commands have the following verb+noun hierarchy:
+The commands follow a verb+noun hierarchy.
 
 ![Commands mindmap](https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IFREXG4lJXtpbml0OnsndGhlbWVWYXJpYWJsZXMnOiB7J3RleHRDb2xvcic6ICcjZmRmNmUzJywgJ2ZvbnRTaXplJzogJzEycHgnfSwnZmxvd2NoYXJ0Jzp7J25vZGVTcGFjaW5nJzogNSwgJ3JhbmtTcGFjaW5nJzogMzB9fX0lJVxuXG5ye3tzZG14LWRsfX1cbnIgLS0tIGYoW2ZldGNoXSkgLS0tIGRhdGEgJiBtZXRhICYga2V5c1xuciAtLS0gbChbbGlzdF0pIC0tLSBzb3VyY2VzICYgZmxvd3MgJiBjb25jZXB0cyAmIGNvZGVzICYgZmVhdHVyZXMgJiBkcml2ZXJzXG5yIC0tLSBjKFtjaGVja10pIC0tLSBzdGF0dXNcbnIgLS0tIHMoW3NldHVwXSkgLS0tIGNvbXBsZXRpb24gJiBsYXVuY2hlclxuXG5jbGFzc0RlZiBkZWZhdWx0IGZpbGw6IzkzYTFhMSxzdHJva2Utd2lkdGg6MHB4XG5saW5rU3R5bGUgZGVmYXVsdCBzdHJva2U6IzkzYTFhMVxuXG5jbGFzc0RlZiBmeCBmaWxsOiNkYzMyMmZcbmNsYXNzIGYsZGF0YSxtZXRhLGtleXMgZng7XG5cbmNsYXNzRGVmIGx4IGZpbGw6Izg1OTkwMFxuY2xhc3MgbCxzb3VyY2VzLGZsb3dzLGNvbmNlcHRzLGNvZGVzLGZlYXR1cmVzLGRyaXZlcnMgbHg7XG5cbmNsYXNzRGVmIGN4IGZpbGw6IzI2OGJkMlxuY2xhc3MgYyxzdGF0dXMgY3g7XG5cbmNsYXNzRGVmIHN4IGZpbGw6I2I1ODkwMFxuY2xhc3Mgcyxjb21wbGV0aW9uLGxhdW5jaGVyLHBpbmcgc3g7IiwibWVybWFpZCI6e30sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
 
