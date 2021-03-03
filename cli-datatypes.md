@@ -1,4 +1,4 @@
-# CLI data types
+# Data types
 
 ## Common
 

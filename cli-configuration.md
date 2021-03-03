@@ -1,4 +1,4 @@
-# CLI configuration
+# Configuration
 
 sdmx-dl command line is designed to work out-of-the-box but [default options](#configure-default-options) and [execution properties](#configure-execution-properties) can be configured if needed. This configuration is done by using [properties files](https://en.wikipedia.org/wiki/.properties).
 
@@ -41,7 +41,7 @@ sdmx-dl.check.status.new-line=UNIX
 Any [Java system property](https://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html) can be modified.
 
 <details>
-<summary>Examples of networking properties: <i>(click to expand)</i></summary>
+<summary>Networking examples: <i>(click to expand)</i></summary>
 
 | Property | Description |
 | --- | --- |
@@ -56,7 +56,7 @@ More on https://docs.oracle.com/javase/8/docs/api/java/net/doc-files/net-propert
 <br/>
 
 <details>
-<summary>Examples of security properties: <i>(click to expand)</i></summary>
+<summary>Security examples: <i>(click to expand)</i></summary>
 
 | Property | Description |
 | --- | --- |

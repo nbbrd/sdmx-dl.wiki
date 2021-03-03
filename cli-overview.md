@@ -1,4 +1,4 @@
-# CLI overview
+# Overview
 
 1. [Installation](./cli-installation)
 2. [Configuration](./cli-configuration)

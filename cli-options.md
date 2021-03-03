@@ -1,4 +1,4 @@
-# CLI options
+# Options
 
 An option has the following caracteristics:
 - it has a name prefixed by two hyphens (e.g. `--version`).

@@ -1,4 +1,4 @@
-# CLI usage
+# Usage
 
 By default, all commands print the result on the standard output.  
 Most commands produce CSV output.

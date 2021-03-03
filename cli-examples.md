@@ -1,4 +1,4 @@
-# CLI examples
+# Examples
 
 The main command is `sdmx-dl`.
 

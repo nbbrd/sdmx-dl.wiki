@@ -1,1 +1,1 @@
-# CLI installation
+# Installation
