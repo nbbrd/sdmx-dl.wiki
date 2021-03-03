@@ -13,7 +13,7 @@ All commands share the following options:
 
 The commands follow a verb+noun hierarchy.
 
-![Commands mindmap](https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IFREXG4lJXtpbml0OnsndGhlbWVWYXJpYWJsZXMnOiB7J3RleHRDb2xvcic6ICcjZmRmNmUzJywgJ2ZvbnRTaXplJzogJzEycHgnfSwnZmxvd2NoYXJ0Jzp7J25vZGVTcGFjaW5nJzogNSwgJ3JhbmtTcGFjaW5nJzogMzB9fX0lJVxuXG5ye3tzZG14LWRsfX1cbnIgLS0tIGYoW2ZldGNoXSkgLS0tIGRhdGEgJiBtZXRhICYga2V5c1xuciAtLS0gbChbbGlzdF0pIC0tLSBzb3VyY2VzICYgZmxvd3MgJiBjb25jZXB0cyAmIGNvZGVzICYgZmVhdHVyZXMgJiBkcml2ZXJzXG5yIC0tLSBjKFtjaGVja10pIC0tLSBzdGF0dXNcbnIgLS0tIHMoW3NldHVwXSkgLS0tIGNvbXBsZXRpb24gJiBsYXVuY2hlclxuXG5jbGFzc0RlZiBkZWZhdWx0IGZpbGw6IzkzYTFhMSxzdHJva2Utd2lkdGg6MHB4XG5saW5rU3R5bGUgZGVmYXVsdCBzdHJva2U6IzkzYTFhMVxuXG5jbGFzc0RlZiBmeCBmaWxsOiNkYzMyMmZcbmNsYXNzIGYsZGF0YSxtZXRhLGtleXMgZng7XG5cbmNsYXNzRGVmIGx4IGZpbGw6Izg1OTkwMFxuY2xhc3MgbCxzb3VyY2VzLGZsb3dzLGNvbmNlcHRzLGNvZGVzLGZlYXR1cmVzLGRyaXZlcnMgbHg7XG5cbmNsYXNzRGVmIGN4IGZpbGw6IzI2OGJkMlxuY2xhc3MgYyxzdGF0dXMgY3g7XG5cbmNsYXNzRGVmIHN4IGZpbGw6I2I1ODkwMFxuY2xhc3Mgcyxjb21wbGV0aW9uLGxhdW5jaGVyLHBpbmcgc3g7IiwibWVybWFpZCI6e30sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
+![Commands mindmap](https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IFREXG4lJXtpbml0OnsndGhlbWVWYXJpYWJsZXMnOiB7J3RleHRDb2xvcic6ICcjZmRmNmUzJywgJ2ZvbnRTaXplJzogJzEycHgnfSwnZmxvd2NoYXJ0Jzp7J25vZGVTcGFjaW5nJzogNSwgJ3JhbmtTcGFjaW5nJzogMzB9fX0lJVxuXG5ye3tzZG14LWRsfX1cbnIgLS0tIGYoW2ZldGNoXSkgLS0tIGRhdGEgJiBtZXRhICYga2V5c1xuciAtLS0gbChbbGlzdF0pIC0tLSBzb3VyY2VzICYgZmxvd3MgJiBjb25jZXB0cyAmIGNvZGVzICYgZmVhdHVyZXMgJiBkcml2ZXJzXG5yIC0tLSBjKFtjaGVja10pIC0tLSBzdGF0dXMgJiBwcm9wZXJ0aWVzXG5yIC0tLSBzKFtzZXR1cF0pIC0tLSBjb21wbGV0aW9uICYgbGF1bmNoZXJcblxuY2xhc3NEZWYgZGVmYXVsdCBmaWxsOiM5M2ExYTEsc3Ryb2tlLXdpZHRoOjBweFxubGlua1N0eWxlIGRlZmF1bHQgc3Ryb2tlOiM5M2ExYTFcblxuY2xhc3NEZWYgZnggZmlsbDojZGMzMjJmXG5jbGFzcyBmLGRhdGEsbWV0YSxrZXlzIGZ4O1xuXG5jbGFzc0RlZiBseCBmaWxsOiM4NTk5MDBcbmNsYXNzIGwsc291cmNlcyxmbG93cyxjb25jZXB0cyxjb2RlcyxmZWF0dXJlcyxkcml2ZXJzIGx4O1xuXG5jbGFzc0RlZiBjeCBmaWxsOiMyNjhiZDJcbmNsYXNzIGMsc3RhdHVzLHByb3BlcnRpZXMgY3g7XG5cbmNsYXNzRGVmIHN4IGZpbGw6I2I1ODkwMFxuY2xhc3Mgcyxjb21wbGV0aW9uLGxhdW5jaGVyLHBpbmcgc3g7IiwibWVybWFpZCI6e30sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
 
 <a id="fetch" href="#fetch">![fetch](https://img.shields.io/badge/fetch--dc322f?style=flat-square)</a>
 
@@ -41,7 +41,8 @@ Subcommands:
 Check resources and services.
 
 Subcommands:
-[status](#check-status)
+[status](#check-status),
+[properties](#check-properties)
 
 <a id="setup" href="#setup">![setup](https://img.shields.io/badge/setup--b58900?style=flat-square)</a>
 
@@ -412,6 +413,32 @@ Output format:
 | Source | State | DurationInMillis | ErrorMessage |
 | --- | --- | --- | --- |
 | ECB |OK | 726 | |
+</details>
+<br/>
+
+<a id="check-properties" href="#check-properties">![check properties](https://img.shields.io/badge/check-properties-268bd2?style=flat-square)</a>
+
+Check sdmx-dl properties.
+
+Example: `sdmx-dl check properties`  
+
+Other options: 
+[`CSV`](./cli-options#csv)
+
+Output format: 
+[
+    [`Scope:enum`](./cli-datatypes#enum),
+    [`PropertyKey:string`](./cli-datatypes#string),
+    [`PropertyValue:string`](./cli-datatypes#string),
+    [`Type:enum`](./cli-datatypes#enum)
+]
+
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+| Scope | PropertyKey | PropertyValue | Type |
+| --- | --- | --- | --- |
+| GLOBAL | sources | C:\Temp\my-sources.xml | WIDE_OPTION |
 </details>
 <br/>
 
