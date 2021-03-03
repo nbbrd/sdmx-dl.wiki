@@ -16,7 +16,7 @@ sdmx-dl command line requires a **Java SE Runtime Environment (JRE) version 8 or
 2. Copy this jar (i.e. `_JAR_`) to any folder on your system (i.e. `_DIR_`)
 3. Create launchers in the install directory:  
    `java -jar "_DIR_\_JAR_" setup generate-launcher -t BASH -o "_DIR_\sdmx-dl"`  
-   `java -jar "_DIR_\_JAR_" setup generate-launcher -t CMD -o "_DIR_\sdmx-dl.bat"`
+   `java -jar "_DIR_\_JAR_" setup generate-launcher -t CMD -o "_DIR_\sdmx-dl.bat"`  
    `java -jar "_DIR_\_JAR_" setup generate-launcher -t PS1 -o "_DIR_\sdmx-dl.ps1"`
 4. Add launchers directory (`_DIR_`) in system path:  
    https://gist.github.com/nex3/c395b2f8fd4b02068be37c961301caa7
