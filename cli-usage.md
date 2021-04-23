@@ -13,7 +13,7 @@ All commands share the following options:
 
 The commands follow a verb+noun hierarchy.
 
-![Commands mindmap](https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IFREXG4lJXtpbml0OnsndGhlbWVWYXJpYWJsZXMnOiB7J3RleHRDb2xvcic6ICcjZmRmNmUzJywgJ2ZvbnRTaXplJzogJzEycHgnfSwnZmxvd2NoYXJ0Jzp7J25vZGVTcGFjaW5nJzogNSwgJ3JhbmtTcGFjaW5nJzogMzB9fX0lJVxuXG5ye3tzZG14LWRsfX1cbnIgLS0tIGYoW2ZldGNoXSkgLS0tIGRhdGEgJiBtZXRhICYga2V5c1xuciAtLS0gbChbbGlzdF0pIC0tLSBzb3VyY2VzICYgZmxvd3MgJiBjb25jZXB0cyAmIGNvZGVzICYgZmVhdHVyZXMgJiBkcml2ZXJzXG5yIC0tLSBjKFtjaGVja10pIC0tLSBzdGF0dXMgJiBwcm9wZXJ0aWVzXG5yIC0tLSBzKFtzZXR1cF0pIC0tLSBjb21wbGV0aW9uICYgbGF1bmNoZXJcblxuY2xhc3NEZWYgZGVmYXVsdCBmaWxsOiM5M2ExYTEsc3Ryb2tlLXdpZHRoOjBweFxubGlua1N0eWxlIGRlZmF1bHQgc3Ryb2tlOiM5M2ExYTFcblxuY2xhc3NEZWYgZnggZmlsbDojZGMzMjJmXG5jbGFzcyBmLGRhdGEsbWV0YSxrZXlzIGZ4O1xuXG5jbGFzc0RlZiBseCBmaWxsOiM4NTk5MDBcbmNsYXNzIGwsc291cmNlcyxmbG93cyxjb25jZXB0cyxjb2RlcyxmZWF0dXJlcyxkcml2ZXJzIGx4O1xuXG5jbGFzc0RlZiBjeCBmaWxsOiMyNjhiZDJcbmNsYXNzIGMsc3RhdHVzLHByb3BlcnRpZXMgY3g7XG5cbmNsYXNzRGVmIHN4IGZpbGw6I2I1ODkwMFxuY2xhc3Mgcyxjb21wbGV0aW9uLGxhdW5jaGVyLHBpbmcgc3g7IiwibWVybWFpZCI6e30sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
+![Commands mindmap](https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IFREXG4lJXtpbml0OnsndGhlbWVWYXJpYWJsZXMnOiB7J3RleHRDb2xvcic6ICcjZmRmNmUzJywgJ2ZvbnRTaXplJzogJzEycHgnfSwnZmxvd2NoYXJ0Jzp7J25vZGVTcGFjaW5nJzogNSwgJ3JhbmtTcGFjaW5nJzogMzB9fX0lJVxuXG5ye3tzZG14LWRsfX1cbnIgLS0tIGYoW2ZldGNoXSkgLS0tIGRhdGEgJiBtZXRhICYga2V5c1xuciAtLS0gbChbbGlzdF0pIC0tLSBzb3VyY2VzICYgZmxvd3MgJiBjb25jZXB0cyAmIGNvZGVzICYgZmVhdHVyZXMgJiBkcml2ZXJzXG5yIC0tLSBjKFtjaGVja10pIC0tLSBzdGF0dXMgJiBhY2Nlc3MgJiBwcm9wZXJ0aWVzXG5yIC0tLSBzKFtzZXR1cF0pIC0tLSBjb21wbGV0aW9uICYgbGF1bmNoZXJcblxuY2xhc3NEZWYgZGVmYXVsdCBmaWxsOiM5M2ExYTEsc3Ryb2tlLXdpZHRoOjBweFxubGlua1N0eWxlIGRlZmF1bHQgc3Ryb2tlOiM5M2ExYTFcblxuY2xhc3NEZWYgZnggZmlsbDojZGMzMjJmXG5jbGFzcyBmLGRhdGEsbWV0YSxrZXlzIGZ4O1xuXG5jbGFzc0RlZiBseCBmaWxsOiM4NTk5MDBcbmNsYXNzIGwsc291cmNlcyxmbG93cyxjb25jZXB0cyxjb2RlcyxmZWF0dXJlcyxkcml2ZXJzIGx4O1xuXG5jbGFzc0RlZiBjeCBmaWxsOiMyNjhiZDJcbmNsYXNzIGMsc3RhdHVzLGFjY2Vzcyxwcm9wZXJ0aWVzIGN4O1xuXG5jbGFzc0RlZiBzeCBmaWxsOiNiNTg5MDBcbmNsYXNzIHMsY29tcGxldGlvbixsYXVuY2hlcixwaW5nIHN4OyIsIm1lcm1haWQiOnt9LCJ1cGRhdGVFZGl0b3IiOmZhbHNlfQ)
 
 <a id="fetch" href="#fetch">![fetch](https://img.shields.io/badge/fetch--dc322f?style=flat-square)</a>
 
@@ -42,6 +42,7 @@ Check resources and services.
 
 Subcommands:
 [status](#check-status),
+[access](#check-access),
 [properties](#check-properties)
 
 <a id="setup" href="#setup">![setup](https://img.shields.io/badge/setup--b58900?style=flat-square)</a>
@@ -403,6 +404,43 @@ Output format:
 [
     [`Source:source`](./cli-datatypes#source),
     [`State:enum`](./cli-datatypes#enum),
+    [`UptimeRatio:double`](./cli-datatypes#double),
+    [`AverageResponseTime:double`](./cli-datatypes#double),
+    [`ErrorMessage:string`](./cli-datatypes#string)
+]
+
+<details>
+<summary>Output sample: <i>(click to expand)</i></summary>
+
+| Source | State | UptimeRatio | AverageResponseTime | ErrorMessage |
+| --- | --- | --- | --- | --- |
+| ECB | UP | 99.691 | | |
+</details>
+<br/>
+
+<a id="check-access" href="#check-access">![check access](https://img.shields.io/badge/check-access-268bd2?style=flat-square)</a>
+
+Check service accessibility.  
+
+Example: `sdmx-dl check access ECB`  
+
+Parameters:
+- [`sources`](./cli-datatypes#list) - Data source names.
+
+Main options:  
+- [`-s, --sources<file>`](./cli-options#sources) - File that provides data source definitions.
+- [`-l, --languages<langs>`](./cli-options#languages) - Language priority list.
+- [`--no-parallel`](./cli-options#no-parallel) - Disable parallel queries.
+- [`--sort`](./cli-options#sort) - Sort output.
+
+Other options: 
+[`CSV`](./cli-options#csv),
+[`Network`](./cli-options#network)
+
+Output format: 
+[
+    [`Source:source`](./cli-datatypes#source),
+    [`Accessible:enum`](./cli-datatypes#enum),
     [`DurationInMillis:int`](./cli-datatypes#int),
     [`ErrorMessage:string`](./cli-datatypes#string)
 ]
@@ -410,9 +448,9 @@ Output format:
 <details>
 <summary>Output sample: <i>(click to expand)</i></summary>
 
-| Source | State | DurationInMillis | ErrorMessage |
+| Source | Accessible| DurationInMillis | ErrorMessage |
 | --- | --- | --- | --- |
-| ECB |OK | 726 | |
+| ECB | YES | 726 | |
 </details>
 <br/>
 
