@@ -78,6 +78,7 @@ Other options:
 Output format:
 [
     [`Series:key`](./cli-datatypes#key),
+    [`ObsAttributes:map`](./cli-datatypes#map),
     [`ObsPeriod:datetime`](./cli-datatypes#datetime),
     [`ObsValue:number`](./cli-datatypes#number)
 ]
@@ -85,12 +86,12 @@ Output format:
 <details>
 <summary>Output sample: <i>(click to expand)</i></summary>
 
-Series | ObsPeriod | ObsValue
---- | --- | ---
-M.CHF.EUR.SP00.A |1999-01-01T00:00:00 | 1.605495
-M.CHF.EUR.SP00.A |1999-02-01T00:00:00 | 1.59785
-M.CHF.EUR.SP00.A |1999-03-01T00:00:00 | 1.595430434782609
-M.CHF.EUR.SP00.A |1999-04-01T00:00:00 | 1.601531818181818
+Series | ObsAttributes | ObsPeriod | ObsValue
+--- | --- | --- | ---
+M.CHF.EUR.SP00.A | OBS_STATUS=A |1999-01-01T00:00:00 | 1.605495
+M.CHF.EUR.SP00.A | OBS_STATUS=A |1999-02-01T00:00:00 | 1.59785
+M.CHF.EUR.SP00.A | OBS_STATUS=A |1999-03-01T00:00:00 | 1.595430434782609
+M.CHF.EUR.SP00.A | OBS_STATUS=A |1999-04-01T00:00:00 | 1.601531818181818
 </details>
 <br/>
 
