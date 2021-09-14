@@ -1,8 +1,8 @@
 # Configuration
 
-sdmx-dl command-line is designed to work out-of-the-box but [default command options](#configure-default-command-options) and [execution properties](#configure-execution-properties) can be configured if needed by using several [properties files](#properties-files).
+sdmx-dl command-line is designed to work out-of-the-box but [default command options](#configure-default-command-options) and [execution properties](#configure-execution-properties) can be configured if needed by using several [properties files](https://en.wikipedia.org/wiki/.properties).
 
-These properties files are all named `sdmx-dl.properties` and are located in different folders. These folders are parsed in the following order:
+These properties files are text files that contains a list of key-value pairs, are all named `sdmx-dl.properties` and are located in different folders. These folders are parsed in the following order:
 1. installation folder (`system`)
 2. user profile folder (`global`)
 3. execution folder (`local`)
@@ -62,13 +62,3 @@ More on https://docs.oracle.com/javase/8/docs/api/java/net/doc-files/net-propert
 More on https://docs.oracle.com/javase/8/docs/technotes/guides/security/jsse/JSSERefGuide.html#InstallationAndCustomization
 </details>
 <br/>
-
-## Properties files
-
-A [properties file](https://en.wikipedia.org/wiki/.properties) is a list of key-value pairs in a text file.
-For example:
-```properties
-# some comment
-key1=value1
-key2=value2
-```
