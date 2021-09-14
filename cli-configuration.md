@@ -1,6 +1,6 @@
 # Configuration
 
-sdmx-dl command line is designed to work out-of-the-box but [default options](#configure-default-options) and [execution properties](#configure-execution-properties) can be configured if needed. This configuration is done by using [properties files](https://en.wikipedia.org/wiki/.properties).
+sdmx-dl command-line is designed to work out-of-the-box but [default command options](#configure-default-command-options) and [execution properties](#configure-execution-properties) can be configured if needed. This configuration is done by using [properties files](https://en.wikipedia.org/wiki/.properties).
 
 A properties file is a list of key-value pairs in a text file.
 For example:
@@ -10,25 +10,25 @@ key1=value1
 key2=value2
 ```
 
-The command line uses a series of files that are all named `sdmx-dl.properties` but are located in different folders. These folders are parsed in the following order:
+The command-line uses a series of files that are all named `sdmx-dl.properties` but are located in different folders. These folders are parsed in the following order:
 1. installation folder (system)
 2. user profile folder (global)
 3. execution folder (local)
 
 Each of these levels (system, global, local) overwrites properties in the previous level; for example, properties in execution folder overrides those in user profile folder. 
 
-## Configure default options
+## Configure default command options
 
 The default values of [command options](./cli-options) can be overridden in two ways:
 
-1. **Widely:** target any command by using the option name.  
+- **Widely** by targeting any command using their option names.  
 ```properties
 # enable verbose mode on all commands
 verbose=true
 # use UNIX new-line type on all commands
 new-line=UNIX
 ```
-2. **Narrowly:** target a specific command by using the option name prefixed by the command full path.  
+- **Narrowly** by targeting a specific command using their option names prefixed by the command full path.  
 ```properties
 # enable verbose mode on status command
 sdmx-dl.check.status.verbose=true
