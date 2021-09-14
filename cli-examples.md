@@ -1,8 +1,6 @@
 # Examples
 
-The main command is `sdmx-dl`.
-
-`fetch` examples:
+<a id="fetch" href="#fetch">![fetch](https://img.shields.io/badge/fetch-examples-dc322f?style=flat-square)</a>
 
 1. Download monthly exchange rates of Swiss franc from ECB  
 `sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A`
@@ -17,11 +15,11 @@ The main command is `sdmx-dl`.
 6. Download available series in a dataset  
 `sdmx-dl fetch keys ECB EXR .CHF.EUR.SP00.A`
 
-`list` examples:
+<a id="list" href="#list">![list](https://img.shields.io/badge/list-examples-859900?style=flat-square)</a>
 
-6. List available datasets from a source (ECB)  
+1. List available datasets from a source (ECB)  
 `sdmx-dl list flows ECB`
-7. List dimensions of a dataset (EXR)  
+2. List dimensions of a dataset (EXR)  
 `sdmx-dl list concepts ECB EXR`
-8. List codes of a dimension (FREQ) of a dataset (EXR)  
+3. List codes of a dimension (FREQ) of a dataset (EXR)  
 `sdmx-dl list codes ECB EXR FREQ`
