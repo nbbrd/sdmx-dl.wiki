@@ -8,7 +8,7 @@
 
 This project has two parts:
 - [a Java library](./api-overview)
-- [a command line program](./cli-overview)
+- [a command-line program](./cli-overview)
 
 ## Why sdmx-dl?
 
