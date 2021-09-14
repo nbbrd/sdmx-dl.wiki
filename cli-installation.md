@@ -2,12 +2,41 @@
 
 ## System and software requirements
 
-sdmx-dl command line runs on any operating systems that support the Java VM (Virtual Machine) such as Microsoft **Windows**, **Solaris** OS, Apple **macOS**, **Ubuntu** and other various **Linux** distributions.
+sdmx-dl command-line runs on any operating systems that support the Java VM (Virtual Machine) such as Microsoft **Windows**, **Solaris** OS, Apple **macOS**, **Ubuntu** and other various **Linux** distributions.
 
-sdmx-dl command line requires a **Java SE Runtime Environment (JRE) version 8 or later** to run on such as **OpenJDK**. You can download a free, binary distribution of the OpenJDK at one of the following provider:
+sdmx-dl command-line requires a **Java SE Runtime Environment (JRE) version 8 or later** to run on such as **OpenJDK**. You can download a free, binary distribution of the OpenJDK at one of the following provider:
 [Zulu JDK](https://www.azul.com/downloads/zulu/),
 [Adoptium](https://adoptium.net/),
 [Amazon Corretto](https://aws.amazon.com/corretto/)
+
+## Automatic installation
+
+The CLI can be easily installed using package managers.
+
+### Windows
+
+#### [Scoop](https://scoop.sh/)
+
+```bat
+scoop bucket add nbbrd https://github.com/nbbrd/scoop-nbbrd.git
+scoop install sdmx-dl
+```
+
+### macOS
+
+#### [homebrew](https://brew.sh/)
+
+```bash
+$ brew install nbbrd/tap/sdmx-dl
+```
+
+### Linux
+
+#### [homebrew](https://brew.sh/)
+
+```bash
+$ brew install nbbrd/tap/sdmx-dl
+```
 
 ## Manual installation
 
@@ -20,17 +49,3 @@ sdmx-dl command line requires a **Java SE Runtime Environment (JRE) version 8 or
    `java -jar "_DIR_\_JAR_" setup generate-launcher -t PS1 -o "_DIR_\sdmx-dl.ps1"`
 4. Add launchers directory (`_DIR_`) in system path:  
    https://gist.github.com/nex3/c395b2f8fd4b02068be37c961301caa7
-
-## Automatic installation
-
-### Windows
-
-(_scoop.sh_ ?)
-
-### macOS
-
-(_brew.sh_ ?)
-
-### Linux
-
-(_brew.sh_ ?)
