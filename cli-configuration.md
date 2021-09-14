@@ -2,7 +2,7 @@
 
 sdmx-dl command-line is designed to work out-of-the-box but [default command options](#configure-default-command-options) and [execution properties](#configure-execution-properties) can be configured if needed by using several [properties files](https://en.wikipedia.org/wiki/.properties).
 
-These properties files are text files that contains a list of key-value pairs, are all named `sdmx-dl.properties` and are located in different folders. These folders are parsed in the following order:
+These files are text files that contains a list of key-value pairs, are all named `sdmx-dl.properties` and are located in 3 different folders. These folders are parsed in the following order:
 1. installation folder (`system`)
 2. user profile folder (`global`)
 3. execution folder (`local`)
