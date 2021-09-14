@@ -1,14 +1,14 @@
-# Overview
+# sdmx-dl - download data from remote SDMX servers
 
 [![Download](https://img.shields.io/github/release/nbbrd/sdmx-dl.svg)](https://github.com/nbbrd/sdmx-dl/releases/latest)
 
-**sdmx-dl - download data from remote SDMX servers**
+## What is sdmx-dl?
 
 [SDMX](https://sdmx.org/?page_id=3425) is a standard for exchanging statistical data and [sdmx-dl](https://github.com/nbbrd/sdmx-dl) is a tool to download that data.
 
 This project has two parts:
-- [a Java library](./api-overview)
-- [a command-line program](./cli-overview)
+- [a command-line tool](./cli-overview) that allows to easily browse and download data
+- [a Java library](./api-overview) that can be incorporated into other projects
 
 ## Why sdmx-dl?
 
