@@ -40,7 +40,7 @@ $ brew install nbbrd/tap/sdmx-dl
 
 ## Manual installation
 
-The CLI consists of one single platform-independent jar.
+The CLI consists of one single platform-independent jar so that its installation is straighforward.
 
 1. Download the latest jar binary (`sdmx-dl*-bin.jar`) at:  
    [https://github.com/nbbrd/sdmx-dl/releases/latest](https://github.com/nbbrd/sdmx-dl/releases/latest)
