@@ -13,7 +13,7 @@ sdmx-dl command-line requires a **Java SE Runtime Environment (JRE) version 8 or
 
 The CLI can be easily installed using package managers.
 
-### Windows
+### ![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/22/windows.png?raw=true) Windows
 
 #### [Scoop](https://scoop.sh/)
 
@@ -22,17 +22,17 @@ scoop bucket add nbbrd https://github.com/nbbrd/scoop-nbbrd.git
 scoop install sdmx-dl
 ```
 
-### macOS
+### ![](https://raw.githubusercontent.com/Rush/Font-Awesome-SVG-PNG/master/black/png/22/apple.png) macOS
 
-#### [homebrew](https://brew.sh/)
+#### [Homebrew](https://brew.sh/)
 
 ```bash
 $ brew install nbbrd/tap/sdmx-dl
 ```
 
-### Linux
+### ![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/22/linux.png?raw=true) Linux
 
-#### [homebrew](https://brew.sh/)
+#### [Homebrew](https://brew.sh/)
 
 ```bash
 $ brew install nbbrd/tap/sdmx-dl
