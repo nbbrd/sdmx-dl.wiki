@@ -6,7 +6,7 @@ sdmx-dl command line runs on any operating systems that support the Java VM (Vir
 
 sdmx-dl command line requires a **Java SE Runtime Environment (JRE) version 8 or later** to run on such as **OpenJDK**. You can download a free, binary distribution of the OpenJDK at one of the following provider:
 [Zulu JDK](https://www.azul.com/downloads/zulu/),
-[AdoptOpenJDK](https://adoptopenjdk.net/),
+[Adoptium](https://adoptium.net/),
 [Amazon Corretto](https://aws.amazon.com/corretto/)
 
 ## Manual installation
