@@ -1,5 +1,10 @@
 # Installation
 
+- [System and software requirements](#system-and-software-requirements)
+- [Automatic installation](#automatic-installation)
+- [Manual installation](#manual-installation)
+- [No installation](#no-installation)
+
 ## System and software requirements
 
 **sdmx-dl CLI** runs on any operating systems that support the Java VM (Virtual Machine) such as Microsoft **Windows**, **Solaris** OS, Apple **macOS**, **Ubuntu** and other various **Linux** distributions.
@@ -55,10 +60,10 @@ The manual installation of the CLI is straighforward:
 
 ## No installation
 
-The CLI is a single executable jar, so it doesn't need to be install to be used.  
+The CLI is a single executable jar, so it doesn't need to be installed to be used.  
 To use the CLI without installing it:
 
 1. Download the latest jar binary (`sdmx-dl*-bin.jar`) at:  
    [https://github.com/nbbrd/sdmx-dl/releases/latest](https://github.com/nbbrd/sdmx-dl/releases/latest)
-2. Run this jar by calling:
+2. Run this jar by calling:  
    `java -jar sdmx-dl-X.Y.Z-bin.jar <command> [<args>]`
