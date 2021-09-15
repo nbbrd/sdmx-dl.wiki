@@ -11,7 +11,8 @@ It requires a **Java SE Runtime Environment (JRE) version 8 or later** to run on
 
 ## Automatic installation
 
-The CLI can be easily installed using package managers.
+The easiest way of installing the CLI is to use package managers.  
+Each operating system has its own manager. See the list below for specific instructions.
 
 ### ![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/22/windows.png?raw=true) Windows
 
@@ -40,7 +41,7 @@ $ brew install nbbrd/tap/sdmx-dl
 
 ## Manual installation
 
-The CLI consists of one single platform-independent jar so that its installation is straighforward.
+The manual installation of the CLI is straighforward:
 
 1. Download the latest jar binary (`sdmx-dl*-bin.jar`) at:  
    [https://github.com/nbbrd/sdmx-dl/releases/latest](https://github.com/nbbrd/sdmx-dl/releases/latest)
@@ -51,3 +52,13 @@ The CLI consists of one single platform-independent jar so that its installation
    `java -jar "_DIR_\_JAR_" setup generate-launcher -t PS1 -o "_DIR_\sdmx-dl.ps1"`
 4. Add launchers directory (`_DIR_`) in system path:  
    https://gist.github.com/nex3/c395b2f8fd4b02068be37c961301caa7
+
+## No installation
+
+The CLI is a single executable jar, so it doesn't need to be install to be used.  
+To use the CLI without installing it:
+
+1. Download the latest jar binary (`sdmx-dl*-bin.jar`) at:  
+   [https://github.com/nbbrd/sdmx-dl/releases/latest](https://github.com/nbbrd/sdmx-dl/releases/latest)
+2. Run this jar by calling:
+   `java -jar sdmxdl-X.Y.Z-bin.jar <command> [<args>]`
