@@ -61,4 +61,4 @@ To use the CLI without installing it:
 1. Download the latest jar binary (`sdmx-dl*-bin.jar`) at:  
    [https://github.com/nbbrd/sdmx-dl/releases/latest](https://github.com/nbbrd/sdmx-dl/releases/latest)
 2. Run this jar by calling:
-   `java -jar sdmxdl-X.Y.Z-bin.jar <command> [<args>]`
+   `java -jar sdmx-dl-X.Y.Z-bin.jar <command> [<args>]`
