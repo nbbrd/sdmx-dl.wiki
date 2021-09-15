@@ -33,7 +33,16 @@ sdmx-dl.check.status.new-line=UNIX
 Any [Java system property](https://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html) can be modified.
 
 <details>
-<summary>Networking examples: <i>(click to expand)</i></summary>
+<summary><b>sdmx-dl backend</b> properties: <i>(click to expand)</i></summary>
+</details>
+
+<details>
+<summary><b>Command-line</b> properties: <i>(click to expand)</i></summary>
+</details>
+
+<details>
+<summary><b>Networking</b> properties: <i>(click to expand)</i></summary>
+<br/>
 
 | Property | Description |
 | --- | --- |
@@ -45,10 +54,10 @@ Any [Java system property](https://docs.oracle.com/javase/tutorial/essential/env
 
 More on https://docs.oracle.com/javase/8/docs/api/java/net/doc-files/net-properties.html
 </details>
-<br/>
 
 <details>
-<summary>Security examples: <i>(click to expand)</i></summary>
+<summary><b>Security</b> properties: <i>(click to expand)</i></summary>
+<br/>
 
 | Property | Description |
 | --- | --- |
@@ -61,4 +70,3 @@ More on https://docs.oracle.com/javase/8/docs/api/java/net/doc-files/net-propert
 
 More on https://docs.oracle.com/javase/8/docs/technotes/guides/security/jsse/JSSERefGuide.html#InstallationAndCustomization
 </details>
-<br/>
