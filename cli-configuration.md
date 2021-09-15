@@ -30,14 +30,29 @@ sdmx-dl.check.status.new-line=UNIX
 
 ## Configure execution properties
 
-Any [Java system property](https://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html) can be modified.
+Execution properties can be customized using [Java system property](https://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html).  
+There are several types of system properties: some are defined by the platform, others by the libraries.
 
 <details>
-<summary><b>sdmx-dl backend</b> properties: <i>(click to expand)</i></summary>
+<summary><b>sdmx-dl</b> properties: <i>(click to expand)</i></summary>
+<br/>
+
+| Property | Description |
+| --- | --- |
+| `sdmxdl.ri.web.backend` | Backend used to perform web requests |
+| `sdmxdl.ri.web.dump.folder` | Folder used to dump body of web responses |
+
 </details>
 
 <details>
 <summary><b>Command-line</b> properties: <i>(click to expand)</i></summary>
+<br/>
+
+| Property | Description |
+| --- | --- |
+| `picocli.ansi` | Disables ANSI colors on output |
+| `org.fusesource.jansi.Ansi.disable` | Disables ANSI support of Windows |
+
 </details>
 
 <details>
