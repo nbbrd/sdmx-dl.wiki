@@ -11,7 +11,7 @@ It requires a **Java SE Runtime Environment (JRE) version 8 or later** to run on
 
 ## Automatic installation
 
-The easiest way of installing the CLI is to use package managers.  
+The easiest way of installing the CLI is to use a package manager.  
 Each operating system has its own manager. See the list below for specific instructions.
 
 ### ![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/22/windows.png?raw=true) Windows
