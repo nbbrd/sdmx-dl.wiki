@@ -4,6 +4,7 @@
 - [Automatic installation](#automatic-installation)
 - [Manual installation](#manual-installation)
 - [No installation](#no-installation)
+- [Troubleshooting](#troubleshooting)
 
 ## System and software requirements
 
@@ -67,3 +68,12 @@ To use the CLI without installing it:
    [https://github.com/nbbrd/sdmx-dl/releases/latest](https://github.com/nbbrd/sdmx-dl/releases/latest)
 2. Run this jar by calling:  
    `java -jar sdmx-dl-X.Y.Z-bin.jar <command> [<args>]`
+
+## Troubleshooting
+
+If the launching of sdmx-dl fails, you can try the following operations in a terminal:
+
+1. Check if Java is properly installed:  
+`java -version`
+2. Check if sdmx-dl is available:  
+`sdmx-dl --version`
