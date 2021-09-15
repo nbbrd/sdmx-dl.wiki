@@ -1,8 +1,15 @@
 # Configuration
 
-**sdmx-dl CLI** is designed to work out-of-the-box but [default command options](#configure-default-command-options) and [execution properties](#configure-execution-properties) can be configured if needed by using several [properties files](https://en.wikipedia.org/wiki/.properties).
+**sdmx-dl CLI** is designed to work out-of-the-box but can be configured if needed by using several [properties files](#properties-files).
 
-These files are text files that contains a list of key-value pairs, are all named `sdmx-dl.properties` and are located in 3 different folders. These folders are parsed in the following order:
+- [Properties files](#properties-files)
+- [Configure default command options](#configure-default-command-options)
+- [Configure execution properties](#configure-execution-properties)
+- [Troubleshooting](#troubleshooting)
+
+## Properties files
+
+The [properties files](https://en.wikipedia.org/wiki/.properties) are text files that contains a list of key-value pairs, are all named `sdmx-dl.properties` and are located in 3 different folders. These folders are parsed in the following order:
 1. installation folder (`system`)
 2. user profile folder (`global`)
 3. execution folder (`local`)
@@ -85,3 +92,6 @@ More on https://docs.oracle.com/javase/8/docs/api/java/net/doc-files/net-propert
 
 More on https://docs.oracle.com/javase/8/docs/technotes/guides/security/jsse/JSSERefGuide.html#InstallationAndCustomization
 </details>
+
+## Troubleshooting
+_WIP_
