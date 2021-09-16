@@ -95,14 +95,11 @@ More on https://docs.oracle.com/javase/8/docs/technotes/guides/security/jsse/JSS
 
 ## Troubleshooting
 
-Using properties files is usually error prone. Fortunatly, sdmx-dl CLI includes a command to pinpoint the problems.
+Using properties files is usually error prone.  
+Fortunatly, sdmx-dl CLI includes a [command to pinpoint the problems](./cli-usage#check-properties): `sdmx-dl check properties`
 
-To list all the properties loaded by the CLI, type in: `sdmx-dl check properties`
-
-Here is a sample output of this command:
-| Scope | PropertyKey | PropertyValue | Type | 
-| --- | --- | --- | --- | 
-| `SYSTEM` | `sources` | `C:\temp\some-sources.xml` | `WIDE_OPTION` | 
-| `SYSTEM` | `org.fusesource.jansi.Ansi.disable` | `true` | `OTHER` | 
-| `GLOBAL` | `sources` | `C:\Users\ABC\other-sources.xml` | `WIDE_OPTION` | 
-| `LOCAL` | `sdmx-dl.check.status.verbose` | `true` | `NARROW_OPTION` | 
+Common problems:
+| Problem | Cause | 
+| --- | --- |
+| Property is not available in the output | The property file is either not in the right folder or is misspelled | 
+| Property doesn't have the right type | The property name is misspelled | 
