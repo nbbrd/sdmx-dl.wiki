@@ -20,7 +20,7 @@ It requires a **Java SE Runtime Environment (JRE) version 8 or later** to run on
 The easiest way of installing the CLI is to use a package manager.  
 Each operating system has its own manager. See the list below for specific instructions.
 
-### ![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/22/windows.png?raw=true) Windows
+### [[https://simpleicons.org/icons/windows.svg|width=22px]] Windows
 
 #### [Scoop](https://scoop.sh/)
 
@@ -29,7 +29,7 @@ scoop bucket add nbbrd https://github.com/nbbrd/scoop-nbbrd.git
 scoop install sdmx-dl
 ```
 
-### ![](https://raw.githubusercontent.com/Rush/Font-Awesome-SVG-PNG/master/black/png/22/apple.png) macOS
+### [[https://simpleicons.org/icons/apple.svg|width=22px]] macOS
 
 #### [Homebrew](https://brew.sh/)
 
@@ -37,7 +37,7 @@ scoop install sdmx-dl
 $ brew install nbbrd/tap/sdmx-dl
 ```
 
-### ![](https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/22/linux.png?raw=true) Linux
+### [[https://simpleicons.org/icons/linux.svg|width=22px]] Linux
 
 #### [Homebrew](https://brew.sh/)
 
