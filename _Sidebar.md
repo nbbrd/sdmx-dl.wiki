@@ -7,3 +7,4 @@
   + [Data types](./cli-datatypes)
   + [Examples](./cli-examples)
 + [Java library](./api-overview)
++ [Supported web services](./supported-web-services)
