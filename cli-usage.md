@@ -475,9 +475,12 @@ Output format:
 <details>
 <summary>Output sample: <i>(click to expand)</i></summary>
 
-| Scope | PropertyKey | PropertyValue | Type |
-| --- | --- | --- | --- |
-| GLOBAL | sources | C:\Temp\my-sources.xml | WIDE_OPTION |
+| Scope | PropertyKey | PropertyValue | Type | 
+| --- | --- | --- | --- | 
+| `SYSTEM` | `sources` | `C:\temp\some-sources.xml` | `WIDE_OPTION` | 
+| `SYSTEM` | `org.fusesource.jansi.Ansi.disable` | `true` | `OTHER` | 
+| `GLOBAL` | `sources` | `C:\Users\ABC\other-sources.xml` | `WIDE_OPTION` | 
+| `LOCAL` | `sdmx-dl.check.status.verbose` | `true` | `NARROW_OPTION` | 
 </details>
 <br/>
 
