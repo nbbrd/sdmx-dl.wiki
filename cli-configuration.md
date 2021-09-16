@@ -94,4 +94,15 @@ More on https://docs.oracle.com/javase/8/docs/technotes/guides/security/jsse/JSS
 </details>
 
 ## Troubleshooting
-_WIP_
+
+Using properties files is usually error prone. Fortunatly, sdmx-dl includes a command to pinpoint the problems.
+
+To list all the properties loaded by the CLI, type in: `sdmx-dl check properties`
+
+Here is a sample output of this command:
+| Scope | PropertyKey | PropertyValue | Type | 
+| --- | --- | --- | --- | 
+| `SYSTEM` | `sources` | `C:\temp\some-sources.xml` | `WIDE_OPTION` | 
+| `SYSTEM` | `org.fusesource.jansi.Ansi.disable` | `true` | `OTHER` | 
+| `GLOBAL` | `sources` | `C:\Users\ABC\other-sources.xml` | `WIDE_OPTION` | 
+| `LOCAL` | `sdmx-dl.check.status.verbose` | `true` | `NARROW_OPTION` | 
