@@ -9,12 +9,13 @@
 
 ## Properties files
 
-The [properties files](https://en.wikipedia.org/wiki/.properties) are text files that contains a list of key-value pairs, are all named `sdmx-dl.properties` and are located in 3 different folders. These folders are parsed in the following order:
-1. installation folder (`system`)
-2. user profile folder (`global`)
-3. execution folder (`local`)
+The [properties files](https://en.wikipedia.org/wiki/.properties) are just text files that contains a list of key-value pairs.  
+All these files are named `sdmx-dl.properties` and are located in 3 different folders which are parsed in a specific order to define a scope:
+1. `SYSTEM`: the installation folder (where the binary is located)
+2. `GLOBAL`: the user profile folder (`%userprofile%` on Windows)
+3. `LOCAL`: the execution folder (where the CLI is called)
 
-Each of these levels (`system`, `global`, `local`) overwrites properties in the previous level; for example, properties in execution folder overrides those in user profile folder. 
+Each of these scopes overwrites properties defined in the previous scope; for example, properties in execution folder overrides those in user profile folder.
 
 ## Command options
 
