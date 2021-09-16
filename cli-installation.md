@@ -3,7 +3,7 @@
 - [System and software requirements](#system-and-software-requirements)
 - [Automatic installation](#automatic-installation)
 - [Manual installation](#manual-installation)
-- [No installation](#no-installation)
+- [Zero installation](#zero-installation)
 - [Troubleshooting](#troubleshooting)
 
 ## System and software requirements
@@ -59,7 +59,7 @@ The manual installation of the CLI is straighforward:
 4. Add launchers directory (`_DIR_`) in system path:  
    https://gist.github.com/nex3/c395b2f8fd4b02068be37c961301caa7
 
-## No installation
+## Zero installation
 
 The CLI is a single executable jar, so it doesn't need to be installed to be used.  
 To use the CLI without installing it:
