@@ -3,8 +3,8 @@
 **sdmx-dl CLI** is designed to work out-of-the-box but can be configured if needed by using several [properties files](#properties-files).
 
 - [Properties files](#properties-files)
-- [Configure default command options](#configure-default-command-options)
-- [Configure execution properties](#configure-execution-properties)
+- [Command options](#command-options)
+- [Execution properties](#execution-properties)
 - [Troubleshooting](#troubleshooting)
 
 ## Properties files
@@ -16,7 +16,7 @@ The [properties files](https://en.wikipedia.org/wiki/.properties) are text files
 
 Each of these levels (`system`, `global`, `local`) overwrites properties in the previous level; for example, properties in execution folder overrides those in user profile folder. 
 
-## Configure default command options
+## Command options
 
 The default values of [command options](./cli-options) can be overridden in two ways:
 
@@ -35,7 +35,7 @@ sdmx-dl.check.status.verbose=true
 sdmx-dl.check.status.new-line=UNIX
 ```
 
-## Configure execution properties
+## Execution properties
 
 Execution properties can be customized using [Java system property](https://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html).  
 There are several types of system properties: some are defined by the platform, others by the libraries.
@@ -95,7 +95,7 @@ More on https://docs.oracle.com/javase/8/docs/technotes/guides/security/jsse/JSS
 
 ## Troubleshooting
 
-Using properties files is usually error prone. Fortunatly, sdmx-dl includes a command to pinpoint the problems.
+Using properties files is usually error prone. Fortunatly, sdmx-dl CLI includes a command to pinpoint the problems.
 
 To list all the properties loaded by the CLI, type in: `sdmx-dl check properties`
 
