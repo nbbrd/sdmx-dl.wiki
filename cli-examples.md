@@ -3,7 +3,7 @@
 <a id="fetch" href="#fetch">![fetch](https://img.shields.io/badge/fetch-examples-dc322f?style=flat-square)</a>
 
 1. Download monthly (`M`) exchange rates (`EXR`) of Swiss franc (`CHF`) from the European Central Bank (`ECB`)  
-   <pre>sdmx-dl <b>fetch data</b> ECB EXR M.CHF.EUR.SP00.A</pre>  
+   <pre>sdmx-dl fetch <b>data</b> ECB EXR M.CHF.EUR.SP00.A</pre>  
 2. Same as 1 with saving into a CSV file  
    <pre>sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A <b>-o C:\somewhere\file.csv</b></pre>
 3. Same as 1 with displaying as human-readable table (PowerShell example)  
