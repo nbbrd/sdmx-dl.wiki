@@ -1,5 +1,11 @@
 # Examples
 
+CLI arguments and flags:
+<pre>
+sdmx-dl <u>fetch data</u> <u>ECB EXR M.CHF.EUR.SP00.A</u> <u>-o chf.csv</u>
+         <i>command</i>         <i>parameters</i>          <i>options</i>
+</pre>
+
 <a id="fetch" href="#fetch">![fetch](https://img.shields.io/badge/fetch-examples-dc322f?style=flat-square)</a>
 
 1. Download monthly (`M`) exchange rates (`EXR`) of Swiss franc (`CHF`) from the European Central Bank (`ECB`)  
