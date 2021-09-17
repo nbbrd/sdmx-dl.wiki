@@ -34,7 +34,7 @@ scoop install sdmx-dl
 #### [Homebrew](https://brew.sh/)
 
 ```bash
-$ brew install nbbrd/tap/sdmx-dl
+brew install nbbrd/tap/sdmx-dl
 ```
 
 ### [[https://simpleicons.org/icons/linux.svg|width=22px]] Linux
@@ -42,7 +42,7 @@ $ brew install nbbrd/tap/sdmx-dl
 #### [Homebrew](https://brew.sh/)
 
 ```bash
-$ brew install nbbrd/tap/sdmx-dl
+brew install nbbrd/tap/sdmx-dl
 ```
 
 ## Manual installation
