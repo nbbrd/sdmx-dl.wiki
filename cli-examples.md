@@ -1,6 +1,6 @@
 # Examples
 
-CLI arguments and flags:
+The general pattern of a command-line interface is:
 <pre>
 sdmx-dl <u>fetch data</u> <u>ECB EXR M.CHF.EUR.SP00.A</u> <u>-o chf.csv</u>
          <i>command</i>         <i>parameters</i>          <i>options</i>
