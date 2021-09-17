@@ -3,23 +3,23 @@
 <a id="fetch" href="#fetch">![fetch](https://img.shields.io/badge/fetch-examples-dc322f?style=flat-square)</a>
 
 1. Download monthly (`M`) exchange rates (`EXR`) of Swiss franc (`CHF`) from the European Central Bank (`ECB`)  
-`sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A`
+   <pre>sdmx-dl <b>fetch data</b> ECB EXR M.CHF.EUR.SP00.A</pre>  
 2. Same as 1 with saving into a CSV file  
-`sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A -o C:\somewhere\file.csv`
+   <pre>sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A <b>-o C:\somewhere\file.csv</b></pre>
 3. Same as 1 with displaying as human-readable table (PowerShell example)  
-`sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A | ConvertFrom-Csv | Select -Last 10 | Format-Table`
+   <pre>sdmx-dl fetch data ECB EXR M.CHF.EUR.SP00.A <b>| ConvertFrom-Csv | Select -Last 10 | Format-Table</b></pre>
 4. Same as 1 with US dollar (`USD`) alongside Swiss franc  
-`sdmx-dl fetch data ECB EXR M.CHF+USD.EUR.SP00.A`
+   <pre>sdmx-dl fetch data ECB EXR M.<b>CHF+USD</b>.EUR.SP00.A</pre>
 5. Same as 1 for every available currencies  
-`sdmx-dl fetch data ECB EXR M..EUR.SP00.A`
+   <pre>sdmx-dl fetch data ECB EXR M<b>..</b>EUR.SP00.A</pre>
 6. Download available series in a dataset  
-`sdmx-dl fetch keys ECB EXR .CHF.EUR.SP00.A`
+   <pre>sdmx-dl fetch <b>keys</b> ECB EXR <b>.</b>CHF.EUR.SP00.A</pre>
 
 <a id="list" href="#list">![list](https://img.shields.io/badge/list-examples-859900?style=flat-square)</a>
 
 1. List available datasets from the European Central Bank (`ECB`)  
-`sdmx-dl list flows ECB`
+   <pre>sdmx-dl list <b>flows ECB</b></pre>
 2. List dimensions of the exchange rates (`EXR`)  
-`sdmx-dl list concepts ECB EXR`
+   <pre>sdmx-dl list <b>concepts</b> ECB <b>EXR</b></pre>
 3. List codes of the frequency dimension (`FREQ`)  
-`sdmx-dl list codes ECB EXR FREQ`
+   <pre>sdmx-dl list <b>codes</b> ECB EXR <b>FREQ</b></pre>
