@@ -3,7 +3,11 @@
 By default, all commands print the result on the standard output.  
 Most commands produce CSV output.
 
-Command arguments are composed of options and positional parameters. Options have a name, positional parameters are usually the values that follow the options, but they may be mixed.
+Command arguments are composed of options and positional parameters. Options have a name, positional parameters are usually the values that follow the options, but they may be mixed. The general pattern is:
+<pre>
+sdmx-dl <u>fetch data</u> <u>ECB EXR M.CHF.EUR.SP00.A</u> <u>-o chf.csv</u>
+         <i>command</i>         <i>parameters</i>          <i>options</i>
+</pre>
 
 All commands share the following options:
 - [`-h, --help`](./cli-options#help) - Show an help message and exit.
