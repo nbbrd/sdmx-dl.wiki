@@ -1,6 +1,6 @@
 # Supported web services
 
-**sdmx-dl** supports any [SDMX-compliant web service](https://github.com/sdmx-twg/sdmx-rest/wiki).
+**sdmx-dl** supports any [SDMX 2.1 RESTful web service](https://github.com/sdmx-twg/sdmx-rest/wiki) as well as a few variants.
 
 It is also bundled with the following pre-configured web services:
 
