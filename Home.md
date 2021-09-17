@@ -32,3 +32,4 @@ This project is licenced as [EUPL-1.2](https://joinup.ec.europa.eu/page/eupl-tex
 - https://github.com/remkop/picocli (Apache-2.0)
 - https://github.com/Hakky54/sslcontext-kickstart (Apache-2.0)
 - https://github.com/EsotericSoftware/kryo (BSD-3-Clause)
+- https://github.com/Tuupertunut/PowerShellLibJava (MIT)
