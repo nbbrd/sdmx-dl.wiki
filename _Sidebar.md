@@ -8,3 +8,4 @@
   + [Examples](./cli-examples)
 + [Java library](./api-overview)
 + [Supported web services](./supported-web-services)
++ [Supported file formats](./supported-file-formats)
