@@ -1,7 +1,7 @@
 # Usage
 
-By default, all commands print the result on the standard output.  
-Most commands produce CSV output.
+By default, all commands print the result on the [standard output](https://en.wikipedia.org/wiki/Standard_streams#Standard_output_(stdout)).  
+Most commands produce [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) content.
 
 Command arguments are composed of options and positional parameters. Options have a name, positional parameters are usually the values that follow the options, but they may be mixed. The general pattern is:
 <pre>
