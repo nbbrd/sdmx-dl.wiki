@@ -1,4 +1,4 @@
-# sdmx-dl - download data from remote SDMX servers
+# sdmx-dl - download SDMX data
 
 [![Download](https://img.shields.io/github/release/nbbrd/sdmx-dl.svg)](https://github.com/nbbrd/sdmx-dl/releases/latest)
 
