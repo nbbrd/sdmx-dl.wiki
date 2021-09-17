@@ -1,4 +1,4 @@
-# Supported-file-formats
+# Supported file formats
 
 **sdmx-dl** supports the following file formats:
 
