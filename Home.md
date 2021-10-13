@@ -1,7 +1,9 @@
 # sdmx-dl - download SDMX data
 
 [![Download](https://img.shields.io/github/release/nbbrd/sdmx-dl.svg)](https://github.com/nbbrd/sdmx-dl/releases/latest)  
-_Note that sdmx-dl is still in heavy development and might change a lot between versions so you shouldn't use it in production._
+_Note that sdmx-dl is still in heavy development and might change a lot between versions, so you shouldn't use it in production._
+
+![](./img/sdmx_logo.png)
 
 ## What is sdmx-dl?
 
