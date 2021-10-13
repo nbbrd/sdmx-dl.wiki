@@ -198,17 +198,18 @@ Output format:
     [`Dialect:string`](./cli-datatypes#string),
     [`Endpoint:url`](./cli-datatypes#url),
     [`Properties:map`](./cli-datatypes#list),
-    [`Website:url`](./cli-datatypes#url)
+    [`Website:url`](./cli-datatypes#url),
+    [`Monitor:string`](./cli-datatypes#monitor)
 ]
 
 <details>
 <summary>Output sample: <i>(click to expand)</i></summary>
 
-Name | Description | Aliases | Driver | Dialect | Endpoint | Properties | Website
---- | --- | --- | --- | --- | --- | --- | ---
-ABS | Australian Bureau of Statistics |  | ri:abs |  | http://stat.data.abs.gov.au/restsdmx/sdmx.ashx |  | http://stat.data.abs.gov.au
-ECB | European Central Bank |  | ri:sdmx21 | ECB2020 | https://sdw-wsrest.ecb.europa.eu/service | detailSupported=true | https://sdw.ecb.europa.eu
-ESTAT | Eurostat | EUROSTAT | connectors:eurostat |  | http://ec.europa.eu/eurostat/SDMX/diss-web/rest |  | https://ec.europa.eu/eurostat/data/database
+|Name|Description|Aliases|Driver|Dialect|Endpoint|Properties|Website|Monitor|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|ABS|Australian Bureau of Statistics||ri:abs||https://stat.data.abs.gov.au/restsdmx/sdmx.ashx||https://stat.data.abs.gov.au|provider=UptimeRobot,id=m783847060-975767bc3a033ea3f3ac8ca2|
+|ECB|European Central Bank||ri:sdmx21|ECB2020|https://sdw-wsrest.ecb.europa.eu/service|detailSupported=true|https://sdw.ecb.europa.eu|provider=UptimeRobot,id=m783846981-b55d7e635c5cdc16e16bac2a|
+|ESTAT|Eurostat|EUROSTAT|connectors:eurostat||https://ec.europa.eu/eurostat/SDMX/diss-web/rest||https://ec.europa.eu/eurostat/data/database|provider=UptimeRobot,id=m783847077-390f706bd3acf8fb640e48df|
 </details>
 <br/>
 
