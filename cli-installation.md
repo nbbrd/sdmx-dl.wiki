@@ -81,7 +81,7 @@ jbang sdmx-dl@nbbrd <command> [<args>]
 ### [[https://simpleicons.org/icons/apachemaven.svg|width=22px]] Maven
 
 <details>
-<summary><b><a href="https://github.com/jbangdev/jbang-maven-plugin/">Apache Maven plugin</a></b> <i>(click to expand)</i></summary>
+<summary><b><a href="https://github.com/jbangdev/jbang-maven-plugin/">JBang Maven plugin</a></b> <i>(click to expand)</i></summary>
 
 ```xml
 <plugin>
@@ -107,10 +107,10 @@ jbang sdmx-dl@nbbrd <command> [<args>]
 ```
 </details>
 
-### [[https://simpleicons.org/icons/gradle.svg|width=22px]] Maven
+### [[https://simpleicons.org/icons/gradle.svg|width=22px]] Gradle
 
 <details>
-<summary><b><a href="https://github.com/jbangdev/jbang-gradle-plugin/">Gradle plugin</a></b> <i>(click to expand)</i></summary>
+<summary><b><a href="https://github.com/jbangdev/jbang-gradle-plugin/">JBang Gradle plugin</a></b> <i>(click to expand)</i></summary>
 
 ```groovy
 plugins {
