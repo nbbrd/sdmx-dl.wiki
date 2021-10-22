@@ -47,7 +47,7 @@ Check resources and services.
 Subcommands:
 [status](#check-status),
 [access](#check-access),
-[properties](#check-properties)
+[config](#check-config)
 
 <a id="setup" href="#setup">![setup](https://img.shields.io/badge/setup--b58900?style=flat-square)</a>
 
@@ -460,11 +460,11 @@ Output format:
 </details>
 <br/>
 
-<a id="check-properties" href="#check-properties">![check properties](https://img.shields.io/badge/check-properties-268bd2?style=flat-square)</a>
+<a id="check-config" href="#check-config">![check config](https://img.shields.io/badge/check-config-268bd2?style=flat-square)</a>
 
-Check sdmx-dl properties.
+Check sdmx-dl configuration.
 
-Example: `sdmx-dl check properties`  
+Example: `sdmx-dl check config`  
 
 Other options: 
 [`CSV`](./cli-options#csv)
@@ -474,13 +474,13 @@ Output format:
     [`Scope:enum`](./cli-datatypes#enum),
     [`PropertyKey:string`](./cli-datatypes#string),
     [`PropertyValue:string`](./cli-datatypes#string),
-    [`Type:enum`](./cli-datatypes#enum)
+    [`Category:enum`](./cli-datatypes#enum)
 ]
 
 <details>
 <summary>Output sample: <i>(click to expand)</i></summary>
 
-| Scope | PropertyKey | PropertyValue | Type | 
+| Scope | PropertyKey | PropertyValue | Category| 
 | --- | --- | --- | --- | 
 | `SYSTEM` | `sources` | `C:\temp\some-sources.xml` | `WIDE_OPTION` | 
 | `SYSTEM` | `org.fusesource.jansi.Ansi.disable` | `true` | `OTHER` | 
