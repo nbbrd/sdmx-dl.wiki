@@ -78,6 +78,35 @@ jbang sdmx-dl@nbbrd <command> [<args>]
 ```
 </details>
 
+### [[https://simpleicons.org/icons/apachemaven.svg|width=22px]] Maven
+
+<details>
+<summary><b><a href="https://github.com/jbangdev/jbang-maven-plugin/">Apache Maven Plugin</a></b> <i>(click to expand)</i></summary>
+
+```xml
+<plugin>
+  <groupId>dev.jbang</groupId>
+  <artifactId>jbang-maven-plugin</artifactId>
+  <version>0.0.7</version>
+  <executions>
+    <execution>
+      <id>run</id>
+      <phase>process-resources</phase>
+      <goals>
+        <goal>run</goal>
+      </goals>
+      <configuration>
+        <script>sdmx-dl@nbbrd</script>
+        <args>
+          <arg>--version</arg>
+        </args>
+      </configuration>
+    </execution>
+  </executions>
+</plugin>
+```
+</details>
+
 ## Manual installation
 
 The manual installation of the CLI is straighforward:
