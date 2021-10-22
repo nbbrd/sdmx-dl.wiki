@@ -32,10 +32,8 @@ SDMX-specific options.
 
 ## CSV
 
-CSV options used to format content.  
-The default format is [RFC4180](https://tools.ietf.org/html/rfc4180).
-
-_Note that delimiter, newLine and quote must use different characters_.
+CSV options used to output content.  
+The format is [RFC4180](https://tools.ietf.org/html/rfc4180).
 
 | Name | Shortcut | Parameter | Description |
 | --- | --- | --- | --- |
@@ -43,9 +41,6 @@ _Note that delimiter, newLine and quote must use different characters_.
 | <a id="gzipped" href="#gzipped">`--gzipped`</a> | `-z` | - | Compress the output file with gzip. |
 | <a id="append" href="#append">`--append`</a> | - | - | Append to the end of the output file. |
 | <a id="encoding" href="#encoding">`--encoding`</a> | `-e` | [`<encoding>`](./cli-datatypes#encoding) | Charset used to encode text. |
-| <a id="delimiter" href="#delimiter">`--delimiter`</a> | `-d` | [`<char>`](./cli-datatypes#char) | Delimiting character. |
-| <a id="new-line" href="#new-line">`--new-line`</a> | `-n` | [`<NewLine>`](./cli-datatypes#enum) | NewLine type (WINDOWS, UNIX, MACINTOSH). |
-| <a id="quote" href="#quote">`--quote`</a> | `-q` | [`<char>`](./cli-datatypes#char) | Quoting character. |
 
 ## Network
 
@@ -59,17 +54,3 @@ Network-related options used to deal with performance, proxies, security and aut
 | <a id="no-system-ssl" href="#no-system-ssl">`--no-system-ssl`</a> | - | - | Disable system truststore. |
 | <a id="no-system-auth" href="#no-system-auth">`--no-system-auth`</a> | - | - | Disable system authentication. |
 | <a id="user" href="#user">`--user`</a> | - | [`<user:password>`](./cli-datatypes#user) | Specify the user and password to use for server authentication. |
-
-## Obs format
-
-Observation options used to format dates, times and numbers.  
-The default date-time format is [ISO-8601](https://en.wikipedia.org/wiki/ISO_8601).
-
-| Name | Shortcut | Parameter | Description |
-| --- | --- | --- | --- |
-| <a id="locale" href="#locale">`--locale`</a> | `-L` | [`<locale>`](./cli-datatypes#locale) | Locale used to format dates, times and numbers. |
-| <a id="date" href="#date">`--date`</a> | `-D` | [`<pattern>`](./cli-datatypes#string) | Pattern used to format dates. |
-| <a id="datetime" href="#datetime">`--datetime`</a> | `-S` | [`<pattern>`](./cli-datatypes#string) | Pattern used to format dates and times. |
-| <a id="number" href="#number">`--number`</a> | `-N` | [`<pattern>`](./cli-datatypes#string) | Pattern used to format numbers. |
-| <a id="no-grouping" href="#no-grouping">`--no-grouping`</a> | -  | - | Ignore number grouping. |
-| <a id="relax-time" href="#relax-time">`--relax-time`</a> | - | - | Use date pattern if time is not necessary. |
