@@ -8,6 +8,7 @@
 ### `string`
 ### `locale`
 ### `datetime`
+The date-time format is [ISO-8601](https://en.wikipedia.org/wiki/ISO_8601).
 
 ### `number`
 A number is a numeric value.
