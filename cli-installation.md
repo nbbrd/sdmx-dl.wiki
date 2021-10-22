@@ -31,6 +31,15 @@ scoop install sdmx-dl
 ```
 </details>
 
+<details>
+<summary><b><a href="https://www.jbang.dev/">JBang</a></b> <i>(click to expand)</i></summary>
+
+```
+// Download, cache, and run
+jbang sdmx-dl@nbbrd <command> [<args>]
+```
+</details>
+
 ### [[https://simpleicons.org/icons/apple.svg|width=22px]] macOS
 
 <details>
@@ -41,6 +50,15 @@ brew install nbbrd/tap/sdmx-dl
 ```
 </details>
 
+<details>
+<summary><b><a href="https://www.jbang.dev/">JBang</a></b> <i>(click to expand)</i></summary>
+
+```
+// Download, cache, and run
+jbang sdmx-dl@nbbrd <command> [<args>]
+```
+</details>
+
 ### [[https://simpleicons.org/icons/linux.svg|width=22px]] Linux
 
 <details>
@@ -48,6 +66,15 @@ brew install nbbrd/tap/sdmx-dl
 
 ```bash
 brew install nbbrd/tap/sdmx-dl
+```
+</details>
+
+<details>
+<summary><b><a href="https://www.jbang.dev/">JBang</a></b> <i>(click to expand)</i></summary>
+
+```
+// Download, cache, and run
+jbang sdmx-dl@nbbrd <command> [<args>]
 ```
 </details>
 
