@@ -78,6 +78,38 @@ jbang sdmx-dl@nbbrd <command> [<args>]
 ```
 </details>
 
+### [[https://simpleicons.org/icons/docker.svg|width=22px]] Docker
+
+<details>
+<summary><b><a href="https://hub.docker.com/repository/docker/jbangdev/jbang-action">docker.io</a></b> <i>(click to expand)</i></summary>
+
+```bash
+docker run -v `pwd`:/ws --workdir=/ws jbangdev/jbang-action sdmx-dl@nbbrd --version
+```
+</details>
+
+<details>
+<summary><b><a href="https://quay.io/repository/jbangdev/jbang-action">quay.io</a></b> <i>(click to expand)</i></summary>
+
+```bash
+docker run -v `pwd`:/ws --workdir=/ws quay.io/jbangdev/jbang-action sdmx-dl@nbbrd --version
+```
+</details>
+
+### [[https://simpleicons.org/icons/github.svg|width=22px]] GitHub Actions
+
+<details>
+<summary><b><a href="https://github.com/marketplace/actions/java-scripting-w-jbang">JBang GitHub Action</a></b> <i>(click to expand)</i></summary>
+
+```yml
+- name: jbang
+  uses: jbangdev/jbang-action@v0.70.0
+  with:
+  script: sdmx-dl@nbbrd
+  scriptargs: "--version"
+```
+</details>
+
 ### [[https://simpleicons.org/icons/apachemaven.svg|width=22px]] Maven
 
 <details>
