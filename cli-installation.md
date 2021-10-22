@@ -23,83 +23,100 @@ Each operating system has its own manager. See the list below for specific instr
 ### [[https://simpleicons.org/icons/windows.svg|width=22px]] Windows
 
 <details>
-<summary><b><a href="https://scoop.sh/">Scoop</a></b> <i>(click to expand)</i></summary>
+<summary><b>Scoop</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```bat
 scoop bucket add nbbrd https://github.com/nbbrd/scoop-nbbrd.git
 scoop install sdmx-dl
 ```
+https://github.com/nbbrd/scoop-nbbrd
 </details>
 
 <details>
-<summary><b><a href="https://www.jbang.dev/">JBang</a></b> <i>(click to expand)</i></summary>
+<summary><b>JBang</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```
 // Download, cache, and run
 jbang sdmx-dl@nbbrd <command> [<args>]
 ```
+https://github.com/nbbrd/jbang-catalog
 </details>
 
 ### [[https://simpleicons.org/icons/apple.svg|width=22px]] macOS
 
 <details>
-<summary><b><a href="https://brew.sh/">Homebrew</a></b> <i>(click to expand)</i></summary>
+<summary><b>Homebrew</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```bash
 brew install nbbrd/tap/sdmx-dl
 ```
+https://github.com/nbbrd/homebrew-tap
 </details>
 
 <details>
-<summary><b><a href="https://www.jbang.dev/">JBang</a></b> <i>(click to expand)</i></summary>
+<summary><b>JBang</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```
 // Download, cache, and run
 jbang sdmx-dl@nbbrd <command> [<args>]
 ```
+https://github.com/nbbrd/jbang-catalog
 </details>
 
 ### [[https://simpleicons.org/icons/linux.svg|width=22px]] Linux
 
 <details>
-<summary><b><a href="https://brew.sh/">Homebrew</a></b> <i>(click to expand)</i></summary>
+<summary><b>Homebrew</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```bash
 brew install nbbrd/tap/sdmx-dl
 ```
+https://github.com/nbbrd/homebrew-tap
 </details>
 
 <details>
-<summary><b><a href="https://www.jbang.dev/">JBang</a></b> <i>(click to expand)</i></summary>
+<summary><b>JBang</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```
 // Download, cache, and run
 jbang sdmx-dl@nbbrd <command> [<args>]
 ```
+https://github.com/nbbrd/jbang-catalog
 </details>
 
 ### [[https://simpleicons.org/icons/docker.svg|width=22px]] Docker
 
 <details>
-<summary><b><a href="https://hub.docker.com/repository/docker/jbangdev/jbang-action">docker.io</a></b> <i>(click to expand)</i></summary>
+<summary><b>docker.io</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```bash
 docker run -v `pwd`:/ws --workdir=/ws jbangdev/jbang-action sdmx-dl@nbbrd --version
 ```
+https://hub.docker.com/repository/docker/jbangdev/jbang-action
 </details>
 
 <details>
-<summary><b><a href="https://quay.io/repository/jbangdev/jbang-action">quay.io</a></b> <i>(click to expand)</i></summary>
+<summary><b>quay.io</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```bash
 docker run -v `pwd`:/ws --workdir=/ws quay.io/jbangdev/jbang-action sdmx-dl@nbbrd --version
 ```
+https://quay.io/repository/jbangdev/jbang-action
 </details>
 
 ### [[https://simpleicons.org/icons/github.svg|width=22px]] GitHub Actions
 
 <details>
-<summary><b><a href="https://github.com/marketplace/actions/java-scripting-w-jbang">JBang GitHub Action</a></b> <i>(click to expand)</i></summary>
+<summary><b>JBang GitHub Action</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```yml
 - name: jbang
@@ -108,12 +125,14 @@ docker run -v `pwd`:/ws --workdir=/ws quay.io/jbangdev/jbang-action sdmx-dl@nbbr
   script: sdmx-dl@nbbrd
   scriptargs: "--version"
 ```
+https://github.com/marketplace/actions/java-scripting-w-jbang
 </details>
 
 ### [[https://simpleicons.org/icons/apachemaven.svg|width=22px]] Maven
 
 <details>
-<summary><b><a href="https://github.com/jbangdev/jbang-maven-plugin/">JBang Maven plugin</a></b> <i>(click to expand)</i></summary>
+<summary><b>JBang Maven plugin</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```xml
 <plugin>
@@ -137,18 +156,21 @@ docker run -v `pwd`:/ws --workdir=/ws quay.io/jbangdev/jbang-action sdmx-dl@nbbr
   </executions>
 </plugin>
 ```
+https://github.com/jbangdev/jbang-maven-plugin/
 </details>
 
 ### [[https://simpleicons.org/icons/gradle.svg|width=22px]] Gradle
 
 <details>
-<summary><b><a href="https://github.com/jbangdev/jbang-gradle-plugin/">JBang Gradle plugin</a></b> <i>(click to expand)</i></summary>
+<summary><b>JBang Gradle plugin</b> <i>(click to expand)</i></summary>
+<br/>
 
 ```groovy
 plugins {
   id 'dev.jbang' version '0.2.0'
 }
 ```
+https://github.com/jbangdev/jbang-gradle-plugin/
 </details>
 
 ## Manual installation
