@@ -119,11 +119,13 @@ https://quay.io/repository/jbangdev/jbang-action
 <br/>
 
 ```yml
-- name: jbang
-  uses: jbangdev/jbang-action@v0.70.0
+- name: Print latest stable version of sdmx-dl
+  uses: jbangdev/jbang-action@v0.81.2
   with:
-  script: sdmx-dl@nbbrd
-  scriptargs: "--version"
+    script: sdmx-dl@nbbrd
+    scriptargs: "--version"
+  env:
+    JBANG_REPO: /root/.jbang/repository
 ```
 https://github.com/marketplace/actions/java-scripting-w-jbang
 </details>
