@@ -124,8 +124,6 @@ https://quay.io/repository/jbangdev/jbang-action
   with:
     script: sdmx-dl@nbbrd
     scriptargs: "--version"
-  env:
-    JBANG_REPO: /root/.jbang/repository
 ```
 https://github.com/marketplace/actions/java-scripting-w-jbang
 </details>
