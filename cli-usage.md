@@ -76,8 +76,7 @@ Main options:
 
 Other options: 
 [`CSV`](./cli-options#csv),
-[`Network`](./cli-options#network),
-[`ObsFormat`](./cli-options#obs-format)
+[`Network`](./cli-options#network)
 
 Output format:
 [
