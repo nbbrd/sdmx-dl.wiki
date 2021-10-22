@@ -22,28 +22,34 @@ Each operating system has its own manager. See the list below for specific instr
 
 ### [[https://simpleicons.org/icons/windows.svg|width=22px]] Windows
 
-#### [Scoop](https://scoop.sh/)
+<details>
+<summary><b><a href="https://scoop.sh/">Scoop</a></b> <i>(click to expand)</i></summary>
 
 ```bat
 scoop bucket add nbbrd https://github.com/nbbrd/scoop-nbbrd.git
 scoop install sdmx-dl
 ```
+</details>
 
 ### [[https://simpleicons.org/icons/apple.svg|width=22px]] macOS
 
-#### [Homebrew](https://brew.sh/)
+<details>
+<summary><b><a href="https://brew.sh/">Homebrew</a></b> <i>(click to expand)</i></summary>
 
 ```bash
 brew install nbbrd/tap/sdmx-dl
 ```
+</details>
 
 ### [[https://simpleicons.org/icons/linux.svg|width=22px]] Linux
 
-#### [Homebrew](https://brew.sh/)
+<details>
+<summary><b><a href="https://brew.sh/">Homebrew</a></b> <i>(click to expand)</i></summary>
 
 ```bash
 brew install nbbrd/tap/sdmx-dl
 ```
+</details>
 
 ## Manual installation
 
