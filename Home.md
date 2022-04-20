@@ -4,7 +4,7 @@
 
 ![](./img/sdmx_logo.png)
 
-_Note that sdmx-dl is still in heavy development and might change a lot between versions, so you shouldn't use it in production._
+> **Disclaimer**: sdmx-dl is still in development and is available <ins>for test only</ins>. **Do not use in production!**
 
 ## What is sdmx-dl?
 
